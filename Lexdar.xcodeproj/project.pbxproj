@@ -7,259 +7,262 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		EEBDDD0F8B2D46D69B86B90C /* LexdarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0533C9E066AE45359E4CE1C4 /* LexdarApp.swift */; };
-		17227B3AFFBB4DAD9312FE9A /* ScanProject.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00BB6FAA2174E6B9091A8A8 /* ScanProject.swift */; };
-		B6C8EB889AA8420ABDA9F320 /* CatalogItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F74C4E4DC5024D898EBE2B18 /* CatalogItem.swift */; };
-		D2733609301642B6AC534D8B /* Catalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D4BF9653FAB48ACB747C21F /* Catalog.swift */; };
-		5DB87CFC240D42879D9D9E86 /* CatalogExtra.swift in Sources */ = {isa = PBXBuildFile; fileRef = B089DDB7B87C455E916802D9 /* CatalogExtra.swift */; };
-		780124727A2248DCB8B60C8B /* CostData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BAA1F1E59AC4412BC10A54D /* CostData.swift */; };
-		637D092F27F54694990BDE0F /* CostModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74F5C28557DE41AAA22428F6 /* CostModel.swift */; };
-		322BF0CA94684E7ABC1E0FA6 /* CostService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90C4C0E0BB804E58A48BE515 /* CostService.swift */; };
-		2329EECA0CC2433DAEE1C171 /* RenovationPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1C43682E71045C3A0C0356A /* RenovationPlan.swift */; };
-		E0CB2CC9BA724DA2A3C7E866 /* ScanStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8760F5CDD1C49AEBC597C3B /* ScanStore.swift */; };
-		B013B6E4F2A040B2AC56CD8C /* FloorPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = C40F9D5C1C8D46A4B2C33979 /* FloorPlan.swift */; };
-		6CF8E39486D748A6A63F1D64 /* RoomCaptureCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47B4181FB68D404D96830BF0 /* RoomCaptureCoordinator.swift */; };
-		6F970CC1C85546B6A4554477 /* RoomCaptureRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44949D008BEC434AB101C442 /* RoomCaptureRepresentable.swift */; };
-		2C8D1796619B4EC68799836D /* ScanCaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95B03BED39B44FB3A556FFB3 /* ScanCaptureView.swift */; };
-		053131C936D54456BD87A4EA /* RoomSceneBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71C350A4B7124E319C8D9A30 /* RoomSceneBuilder.swift */; };
-		A1C36BD08E09410F9B448992 /* MaterialTextures.swift in Sources */ = {isa = PBXBuildFile; fileRef = D26FA825A5784E50B6D1CBBD /* MaterialTextures.swift */; };
-		A2A2FD62E0B6486ABD45150A /* ItemModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7606F2F19C264CB4A7CF8553 /* ItemModels.swift */; };
-		CE2BF4B25F104FFE9C71F869 /* RenovationSceneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1621924258314675973D4D50 /* RenovationSceneView.swift */; };
-		F6E172CD43F94C51805F19B1 /* RoomPlanImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2486A93985FE47D0A758D26B /* RoomPlanImporter.swift */; };
-		6BE4C75D3D1E481F9F6C977E /* FloorPlanSceneBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3619C120D91F4F7185F5602B /* FloorPlanSceneBuilder.swift */; };
-		03220FAB07F54FE2A6C5F5AC /* LiveRoomPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82273AC0D1084209874A302E /* LiveRoomPreview.swift */; };
-		82A3FA803521466C9044B324 /* FloorPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D74A5DCFC68F438BAD9530E3 /* FloorPlanView.swift */; };
-		A8CDFFAA96AF4552AC6754DB /* CatalogBrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62D902CFA52B435DB0FA8AA2 /* CatalogBrowserView.swift */; };
-		67DECE22D1CF49AEAFD8A9BD /* RenovationEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9749605BBD724038ACF46A64 /* RenovationEditorView.swift */; };
-		D5F94F8C6CD24F9CA4BD3048 /* BlueprintLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4659E47C292A4E61A922B90A /* BlueprintLayout.swift */; };
-		F735E4E90512463FB2B3E7EB /* BlueprintView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1157D188FA94ED796035F59 /* BlueprintView.swift */; };
-		4DADBBC5C1C0473487D1430A /* BlueprintEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 382C07FF9C674D438865AA78 /* BlueprintEditorView.swift */; };
-		0A34498EC93A47459030B989 /* BlueprintPDFExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60D081B8F3B14FD8A550D689 /* BlueprintPDFExportView.swift */; };
-		3ABA903CBF3D4A2DA23F2F9E /* FloorPlanListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 259A7C6B3A5D4675BDF5AF3B /* FloorPlanListView.swift */; };
-		C10B70F87B8D466EB48CA4BB /* FloorPlan3DPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60567479EFF048188845C750 /* FloorPlan3DPreviewView.swift */; };
-		BC8CA5FCE2DD4FB5BECCEDA4 /* BlueprintDXFExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8A44B5CC1BC4C648B718644 /* BlueprintDXFExportView.swift */; };
-		8DB9205DC0094A3086ED3B96 /* BlueprintAnnotationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 061CDCF39D1041509A940B86 /* BlueprintAnnotationView.swift */; };
-		2BBFA7B386F046ED9B1E702D /* BlueprintPNGExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17A71AD76A0E436780BBD354 /* BlueprintPNGExportView.swift */; };
-		87F34B99F060486F8169F6EF /* FloorPlanARView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 453635F56CB842ACA0156D63 /* FloorPlanARView.swift */; };
-		4480BCFD90F9411C903510D8 /* PropertySummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C2FA23A9AC84622B928A802 /* PropertySummaryView.swift */; };
-		B742FA9EA1744B5190209F9D /* FloorPlanMeshExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E3B35413F04BDAB09A9B01 /* FloorPlanMeshExport.swift */; };
-		C43992AAAD2647C99183EF7A /* FloorPlanIFCExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 950B297966B0481980FF6424 /* FloorPlanIFCExport.swift */; };
-		374D67BD87A143CA9AFDE5CA /* ModelExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CB997E30FD7412A8975BAA2 /* ModelExportView.swift */; };
-		37EE6CEEAA734EFBA7D8732B /* PlanScheduleExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9DDDACCA2B24567920865C5 /* PlanScheduleExport.swift */; };
-		3A2D2520887E4C90A2742E93 /* LANSyncView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B4EB389AC1C45F68EBFC790 /* LANSyncView.swift */; };
-		684317FB6626430B9F7BA1B4 /* MeasureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8758802DCD724007A4BBAE78 /* MeasureView.swift */; };
-		8B59A427104E465DAF4C6223 /* RenovationSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17E40ABE2AF64C0E8B456762 /* RenovationSummaryView.swift */; };
-		60FBE8AC50514783A4310E9D /* CostEstimateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CD1517B03854DBA9BAAAA7B /* CostEstimateView.swift */; };
-		1E6E79FF4F284F8F8BFA3642 /* PlanChecksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1CAC4295C894B418CB0BB98 /* PlanChecksView.swift */; };
-		DB146FFD15E4449B8D999F3C /* ScanListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D474194F90448F8BEAD4D78 /* ScanListView.swift */; };
-		888FADC4C1A74E0D8C98E748 /* ScanDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C253DDCA8E8A4E41A5F9CB03 /* ScanDetailView.swift */; };
-		B050FF2F44DE4EE782A0BA8B /* USDZPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07F31FF0C3C04307A278E83C /* USDZPreviewView.swift */; };
-		004AD53EBF444DA3B2AA3F70 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1AA7D3DAB5B4AE58F5ADF57 /* Assets.xcassets */; };
-		8A570B4F53B64130AC8E2D04 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FBAB63EA9F464D7AB1D7F807 /* Preview Assets.xcassets */; };
-		339CE0867A1749E2AAAF2C47 /* RoomPlan.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 44216EEFB8634C11AC89324F /* RoomPlan.framework */; };
-		86DCAD07E642472AA9172697 /* ARKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7AABD1D5754E4B24A9FC2308 /* ARKit.framework */; };
-		78AA3FAC2DC34BDC8F96C6C4 /* SceneKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 561F6ED1510C43139AF11DCC /* SceneKit.framework */; };
-		6CDFF16669534450B8F0C7ED /* QuickLook.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4117176F62E447008E0F25E0 /* QuickLook.framework */; };
-		8A8D9AEBE9A6495FA8FCF4F3 /* PDFKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 567249E59F4D4521A52D887C /* PDFKit.framework */; };
-		DADD85E26B144CF3AF761E93 /* PencilKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 386B82841B8948D792F9C262 /* PencilKit.framework */; };
-		331615D3AE6B4037A939D7D3 /* PhotosUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E0860EA9007344CCB2349017 /* PhotosUI.framework */; };
+		3BAC02E85ECB447490953629 /* LexdarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 743A744A3EB243F5AB5F0E88 /* LexdarApp.swift */; };
+		F46A36D326F34567B4FEAAEA /* ScanProject.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC63A055A0004DB7AAEDE1F4 /* ScanProject.swift */; };
+		98F05D8AB660420796C72D9D /* CatalogItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = D44F75303EA642349E0E474C /* CatalogItem.swift */; };
+		30D2E4CF386E40A4B11896B6 /* Catalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = B99ABDA66872479181B74F66 /* Catalog.swift */; };
+		4D101CC405AF4E1588D3E2D5 /* CatalogExtra.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5D850D198E741CDA149DA99 /* CatalogExtra.swift */; };
+		575CB950EEF44BABAD2403A0 /* CostData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 142BA25E2E964073919F28FB /* CostData.swift */; };
+		2F9E2BF622874728BCEC2E2B /* CostModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2AF3A07EEFB4E779A6C6DD1 /* CostModel.swift */; };
+		7DBCE8F3049E4CA8B54C3A6A /* CostService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 258D3335505E4BD5ADCFEDEE /* CostService.swift */; };
+		F6DA408EA9634C8BB1C8FB98 /* RenovationPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F73E2EBACB8409FA4DD52D9 /* RenovationPlan.swift */; };
+		4C4838CADBFD448BAE96F6C7 /* ScanStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EA8FC9A06F643729CEBE3BE /* ScanStore.swift */; };
+		E540C96770E041ED9BCA8A2A /* FloorPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = F51EA2FD78804F33AD6878A9 /* FloorPlan.swift */; };
+		7667CE89DF3F41EEA2ADF01E /* RoomCaptureCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33981337934B4B4AA0E363FC /* RoomCaptureCoordinator.swift */; };
+		01CCF799A4AD45A99A7E5831 /* RoomCaptureRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC1E41BC060E465CAB421DA7 /* RoomCaptureRepresentable.swift */; };
+		903917E53C6541EC8CAD46FB /* ScanCaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D71BACDCE00B4F4BA3335AB6 /* ScanCaptureView.swift */; };
+		6598B1890B7F4834A7052A62 /* RoomSceneBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2D52DFAB5684A61A9062F1A /* RoomSceneBuilder.swift */; };
+		6E02BFC4CC994E2185DF903D /* MaterialTextures.swift in Sources */ = {isa = PBXBuildFile; fileRef = 525726F473F344ACBEF27CBF /* MaterialTextures.swift */; };
+		C901A0EAAB8443A78031A8C1 /* ItemModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9033B9687E254D2EA24A7A49 /* ItemModels.swift */; };
+		E02AB3AE9DBA4BA780484E1D /* Room3DViewer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10AA232B207F4F1D9E3097B7 /* Room3DViewer.swift */; };
+		CC4F98AE6947411C985CC0B1 /* RenovationSceneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40E7335093E14D6AABBF8E79 /* RenovationSceneView.swift */; };
+		9A9B120FFED04449955E0B1B /* RoomPlanImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEB041ED90424DCDB8A9EFE1 /* RoomPlanImporter.swift */; };
+		31B6CA6EF51E4BDE98CE10B4 /* FloorPlanSceneBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4554D78A16FF4C908D527F99 /* FloorPlanSceneBuilder.swift */; };
+		9D89A60125C34814BE19E0E3 /* LiveRoomPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 796F94F2978642F28F09AC7B /* LiveRoomPreview.swift */; };
+		89AEF956F2A44F63B47EBBE0 /* FloorPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D12459CDA6DE4EB1863BA0B1 /* FloorPlanView.swift */; };
+		F929A0D227104AFB9BF5CBC4 /* CatalogBrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2278A3A26F06447A98EE7C90 /* CatalogBrowserView.swift */; };
+		E3A6A026FB044B0DA34AE141 /* RenovationEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80686A9235A3481098720BFE /* RenovationEditorView.swift */; };
+		28C31DD6CB1546B5A637C0FD /* BlueprintLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69FB5F395CB84A84AD7E5D70 /* BlueprintLayout.swift */; };
+		8D9382C53FD54BFAA698DC98 /* BlueprintView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26BFF220DE3842A384BB21C3 /* BlueprintView.swift */; };
+		F9183B7CD0EA41AAB6C5DB79 /* BlueprintEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05B41ABCB3B4438E964A95D5 /* BlueprintEditorView.swift */; };
+		D5DA9C1069FD4987AC74FCAC /* BlueprintPDFExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5CBD3F9F6664AAAB5CEA937 /* BlueprintPDFExportView.swift */; };
+		122A2E2BA15A4B55BC2D727A /* FloorPlanListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4A7FB99628F41D4A1B015F0 /* FloorPlanListView.swift */; };
+		B31F87ECB800417887EA3925 /* FloorPlan3DPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95EF743B320747869BAFB675 /* FloorPlan3DPreviewView.swift */; };
+		EABBFB5421C14E868DB77A38 /* BlueprintDXFExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3F998A8DBB64C489A57FE1C /* BlueprintDXFExportView.swift */; };
+		80607AE9E26C4AF9BC697FB9 /* BlueprintAnnotationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0738011852B4CDC88F3AE59 /* BlueprintAnnotationView.swift */; };
+		B2DDBBA11F4C4D5DB2145C34 /* BlueprintPNGExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D39E2706D36544D7919119E1 /* BlueprintPNGExportView.swift */; };
+		072937E4A35C42C2922C9218 /* FloorPlanARView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2F2B203B84F4D3DA89A88D6 /* FloorPlanARView.swift */; };
+		DC00817465C84B659F9FB9E6 /* PropertySummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90C56B769F7F4FF48CD4FF1A /* PropertySummaryView.swift */; };
+		9C7EDE467F334784A072A01C /* FloorPlanMeshExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5551B7AE1E34C3AA8C4DA6E /* FloorPlanMeshExport.swift */; };
+		7CA70A709A104BC59D2AD29C /* FloorPlanIFCExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5386A53DF184C8BB1D073B3 /* FloorPlanIFCExport.swift */; };
+		FA253D19CAA34450854C1617 /* ModelExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915760F6E711408285A850CA /* ModelExportView.swift */; };
+		03536328D790480580C6F570 /* PlanScheduleExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 257E23BA08DD44349D85F259 /* PlanScheduleExport.swift */; };
+		C2BBE234E239486696C18DF8 /* LANSyncView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F93786651FD4E1EBEAAAC0B /* LANSyncView.swift */; };
+		15A1D63B959F45EA8EDC6FE2 /* MeasureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6458F460EB6B435AA6A474B5 /* MeasureView.swift */; };
+		930D8CA9554C49C6BEA7E7A7 /* RenovationSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA71052284C6490186D1E145 /* RenovationSummaryView.swift */; };
+		EC77E72618B6493A99D3AAEE /* CostEstimateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61C94296161D404AB57ED2B0 /* CostEstimateView.swift */; };
+		C5C886DBA93E41DC9D6F8341 /* PlanChecksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C4011D819664B79A0EEF39A /* PlanChecksView.swift */; };
+		C231D22E960B4A238CFC198C /* ScanListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3720FB306C1746649B088D68 /* ScanListView.swift */; };
+		27A25771C9CB41BD9231CA67 /* ScanDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5E561E323D4C6787526E4D /* ScanDetailView.swift */; };
+		E2DB4526BD21494B8955D0C3 /* USDZPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6202D9A0B752499384A86F3E /* USDZPreviewView.swift */; };
+		888D601B3F1941C2BEE7264A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F2D2C76CF7AD45509A9853C4 /* Assets.xcassets */; };
+		C0BE8281EDE24821857E7264 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7CE19D5D154A4DBA99C46366 /* Preview Assets.xcassets */; };
+		BF208D08589A4D4BBA09FE77 /* RoomPlan.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A6167F4CC6D240AE8FA867ED /* RoomPlan.framework */; };
+		CD28FFA34403456F96333ED3 /* ARKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2505045554654CA8A80E0E21 /* ARKit.framework */; };
+		AF5D8D0E094A49B0907DC787 /* SceneKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1DBA0D0A743E4E00AC8E48A7 /* SceneKit.framework */; };
+		2B395AF953D046D9955BE135 /* QuickLook.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CC9E883FFA88452C85A73220 /* QuickLook.framework */; };
+		D1A0E316A0054C5FBFA6A4D0 /* PDFKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B7B3FCDAB0544AF58D5129C7 /* PDFKit.framework */; };
+		28F0553BD20A47FF9C2A6BA5 /* PencilKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B7494CDDFFC748D2A51D8253 /* PencilKit.framework */; };
+		4B80EBFE6656439CAF420E3B /* PhotosUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0AD24065D76649A799D41BB4 /* PhotosUI.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		3D8F6E4CA1454892A7ED6772 /* Lexdar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Lexdar.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		0533C9E066AE45359E4CE1C4 /* LexdarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LexdarApp.swift"; sourceTree = "<group>"; };
-		F00BB6FAA2174E6B9091A8A8 /* ScanProject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScanProject.swift"; sourceTree = "<group>"; };
-		F74C4E4DC5024D898EBE2B18 /* CatalogItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CatalogItem.swift"; sourceTree = "<group>"; };
-		0D4BF9653FAB48ACB747C21F /* Catalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Catalog.swift"; sourceTree = "<group>"; };
-		B089DDB7B87C455E916802D9 /* CatalogExtra.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CatalogExtra.swift"; sourceTree = "<group>"; };
-		6BAA1F1E59AC4412BC10A54D /* CostData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CostData.swift"; sourceTree = "<group>"; };
-		74F5C28557DE41AAA22428F6 /* CostModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CostModel.swift"; sourceTree = "<group>"; };
-		90C4C0E0BB804E58A48BE515 /* CostService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CostService.swift"; sourceTree = "<group>"; };
-		E1C43682E71045C3A0C0356A /* RenovationPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RenovationPlan.swift"; sourceTree = "<group>"; };
-		D8760F5CDD1C49AEBC597C3B /* ScanStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScanStore.swift"; sourceTree = "<group>"; };
-		C40F9D5C1C8D46A4B2C33979 /* FloorPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlan.swift"; sourceTree = "<group>"; };
-		47B4181FB68D404D96830BF0 /* RoomCaptureCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RoomCaptureCoordinator.swift"; sourceTree = "<group>"; };
-		44949D008BEC434AB101C442 /* RoomCaptureRepresentable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RoomCaptureRepresentable.swift"; sourceTree = "<group>"; };
-		95B03BED39B44FB3A556FFB3 /* ScanCaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScanCaptureView.swift"; sourceTree = "<group>"; };
-		71C350A4B7124E319C8D9A30 /* RoomSceneBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RoomSceneBuilder.swift"; sourceTree = "<group>"; };
-		D26FA825A5784E50B6D1CBBD /* MaterialTextures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MaterialTextures.swift"; sourceTree = "<group>"; };
-		7606F2F19C264CB4A7CF8553 /* ItemModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ItemModels.swift"; sourceTree = "<group>"; };
-		1621924258314675973D4D50 /* RenovationSceneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RenovationSceneView.swift"; sourceTree = "<group>"; };
-		2486A93985FE47D0A758D26B /* RoomPlanImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RoomPlanImporter.swift"; sourceTree = "<group>"; };
-		3619C120D91F4F7185F5602B /* FloorPlanSceneBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlanSceneBuilder.swift"; sourceTree = "<group>"; };
-		82273AC0D1084209874A302E /* LiveRoomPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LiveRoomPreview.swift"; sourceTree = "<group>"; };
-		D74A5DCFC68F438BAD9530E3 /* FloorPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlanView.swift"; sourceTree = "<group>"; };
-		62D902CFA52B435DB0FA8AA2 /* CatalogBrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CatalogBrowserView.swift"; sourceTree = "<group>"; };
-		9749605BBD724038ACF46A64 /* RenovationEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RenovationEditorView.swift"; sourceTree = "<group>"; };
-		4659E47C292A4E61A922B90A /* BlueprintLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintLayout.swift"; sourceTree = "<group>"; };
-		A1157D188FA94ED796035F59 /* BlueprintView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintView.swift"; sourceTree = "<group>"; };
-		382C07FF9C674D438865AA78 /* BlueprintEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintEditorView.swift"; sourceTree = "<group>"; };
-		60D081B8F3B14FD8A550D689 /* BlueprintPDFExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintPDFExportView.swift"; sourceTree = "<group>"; };
-		259A7C6B3A5D4675BDF5AF3B /* FloorPlanListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlanListView.swift"; sourceTree = "<group>"; };
-		60567479EFF048188845C750 /* FloorPlan3DPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlan3DPreviewView.swift"; sourceTree = "<group>"; };
-		E8A44B5CC1BC4C648B718644 /* BlueprintDXFExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintDXFExportView.swift"; sourceTree = "<group>"; };
-		061CDCF39D1041509A940B86 /* BlueprintAnnotationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintAnnotationView.swift"; sourceTree = "<group>"; };
-		17A71AD76A0E436780BBD354 /* BlueprintPNGExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintPNGExportView.swift"; sourceTree = "<group>"; };
-		453635F56CB842ACA0156D63 /* FloorPlanARView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlanARView.swift"; sourceTree = "<group>"; };
-		0C2FA23A9AC84622B928A802 /* PropertySummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PropertySummaryView.swift"; sourceTree = "<group>"; };
-		31E3B35413F04BDAB09A9B01 /* FloorPlanMeshExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlanMeshExport.swift"; sourceTree = "<group>"; };
-		950B297966B0481980FF6424 /* FloorPlanIFCExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlanIFCExport.swift"; sourceTree = "<group>"; };
-		9CB997E30FD7412A8975BAA2 /* ModelExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ModelExportView.swift"; sourceTree = "<group>"; };
-		F9DDDACCA2B24567920865C5 /* PlanScheduleExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlanScheduleExport.swift"; sourceTree = "<group>"; };
-		9B4EB389AC1C45F68EBFC790 /* LANSyncView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LANSyncView.swift"; sourceTree = "<group>"; };
-		8758802DCD724007A4BBAE78 /* MeasureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MeasureView.swift"; sourceTree = "<group>"; };
-		17E40ABE2AF64C0E8B456762 /* RenovationSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RenovationSummaryView.swift"; sourceTree = "<group>"; };
-		2CD1517B03854DBA9BAAAA7B /* CostEstimateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CostEstimateView.swift"; sourceTree = "<group>"; };
-		A1CAC4295C894B418CB0BB98 /* PlanChecksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlanChecksView.swift"; sourceTree = "<group>"; };
-		2D474194F90448F8BEAD4D78 /* ScanListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScanListView.swift"; sourceTree = "<group>"; };
-		C253DDCA8E8A4E41A5F9CB03 /* ScanDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScanDetailView.swift"; sourceTree = "<group>"; };
-		07F31FF0C3C04307A278E83C /* USDZPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "USDZPreviewView.swift"; sourceTree = "<group>"; };
-		A1AA7D3DAB5B4AE58F5ADF57 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
-		FBAB63EA9F464D7AB1D7F807 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
-		3BA9ADB31E2949018112CB5B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
-		44216EEFB8634C11AC89324F /* RoomPlan.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = RoomPlan.framework; path = System/Library/Frameworks/RoomPlan.framework; sourceTree = SDKROOT; };
-		7AABD1D5754E4B24A9FC2308 /* ARKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ARKit.framework; path = System/Library/Frameworks/ARKit.framework; sourceTree = SDKROOT; };
-		561F6ED1510C43139AF11DCC /* SceneKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SceneKit.framework; path = System/Library/Frameworks/SceneKit.framework; sourceTree = SDKROOT; };
-		4117176F62E447008E0F25E0 /* QuickLook.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuickLook.framework; path = System/Library/Frameworks/QuickLook.framework; sourceTree = SDKROOT; };
-		567249E59F4D4521A52D887C /* PDFKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PDFKit.framework; path = System/Library/Frameworks/PDFKit.framework; sourceTree = SDKROOT; };
-		386B82841B8948D792F9C262 /* PencilKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PencilKit.framework; path = System/Library/Frameworks/PencilKit.framework; sourceTree = SDKROOT; };
-		E0860EA9007344CCB2349017 /* PhotosUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PhotosUI.framework; path = System/Library/Frameworks/PhotosUI.framework; sourceTree = SDKROOT; };
+		3A2CFBD70B994B15809A5101 /* Lexdar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Lexdar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		743A744A3EB243F5AB5F0E88 /* LexdarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LexdarApp.swift"; sourceTree = "<group>"; };
+		AC63A055A0004DB7AAEDE1F4 /* ScanProject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScanProject.swift"; sourceTree = "<group>"; };
+		D44F75303EA642349E0E474C /* CatalogItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CatalogItem.swift"; sourceTree = "<group>"; };
+		B99ABDA66872479181B74F66 /* Catalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Catalog.swift"; sourceTree = "<group>"; };
+		A5D850D198E741CDA149DA99 /* CatalogExtra.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CatalogExtra.swift"; sourceTree = "<group>"; };
+		142BA25E2E964073919F28FB /* CostData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CostData.swift"; sourceTree = "<group>"; };
+		C2AF3A07EEFB4E779A6C6DD1 /* CostModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CostModel.swift"; sourceTree = "<group>"; };
+		258D3335505E4BD5ADCFEDEE /* CostService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CostService.swift"; sourceTree = "<group>"; };
+		5F73E2EBACB8409FA4DD52D9 /* RenovationPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RenovationPlan.swift"; sourceTree = "<group>"; };
+		2EA8FC9A06F643729CEBE3BE /* ScanStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScanStore.swift"; sourceTree = "<group>"; };
+		F51EA2FD78804F33AD6878A9 /* FloorPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlan.swift"; sourceTree = "<group>"; };
+		33981337934B4B4AA0E363FC /* RoomCaptureCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RoomCaptureCoordinator.swift"; sourceTree = "<group>"; };
+		AC1E41BC060E465CAB421DA7 /* RoomCaptureRepresentable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RoomCaptureRepresentable.swift"; sourceTree = "<group>"; };
+		D71BACDCE00B4F4BA3335AB6 /* ScanCaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScanCaptureView.swift"; sourceTree = "<group>"; };
+		A2D52DFAB5684A61A9062F1A /* RoomSceneBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RoomSceneBuilder.swift"; sourceTree = "<group>"; };
+		525726F473F344ACBEF27CBF /* MaterialTextures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MaterialTextures.swift"; sourceTree = "<group>"; };
+		9033B9687E254D2EA24A7A49 /* ItemModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ItemModels.swift"; sourceTree = "<group>"; };
+		10AA232B207F4F1D9E3097B7 /* Room3DViewer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Room3DViewer.swift"; sourceTree = "<group>"; };
+		40E7335093E14D6AABBF8E79 /* RenovationSceneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RenovationSceneView.swift"; sourceTree = "<group>"; };
+		CEB041ED90424DCDB8A9EFE1 /* RoomPlanImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RoomPlanImporter.swift"; sourceTree = "<group>"; };
+		4554D78A16FF4C908D527F99 /* FloorPlanSceneBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlanSceneBuilder.swift"; sourceTree = "<group>"; };
+		796F94F2978642F28F09AC7B /* LiveRoomPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LiveRoomPreview.swift"; sourceTree = "<group>"; };
+		D12459CDA6DE4EB1863BA0B1 /* FloorPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlanView.swift"; sourceTree = "<group>"; };
+		2278A3A26F06447A98EE7C90 /* CatalogBrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CatalogBrowserView.swift"; sourceTree = "<group>"; };
+		80686A9235A3481098720BFE /* RenovationEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RenovationEditorView.swift"; sourceTree = "<group>"; };
+		69FB5F395CB84A84AD7E5D70 /* BlueprintLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintLayout.swift"; sourceTree = "<group>"; };
+		26BFF220DE3842A384BB21C3 /* BlueprintView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintView.swift"; sourceTree = "<group>"; };
+		05B41ABCB3B4438E964A95D5 /* BlueprintEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintEditorView.swift"; sourceTree = "<group>"; };
+		B5CBD3F9F6664AAAB5CEA937 /* BlueprintPDFExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintPDFExportView.swift"; sourceTree = "<group>"; };
+		F4A7FB99628F41D4A1B015F0 /* FloorPlanListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlanListView.swift"; sourceTree = "<group>"; };
+		95EF743B320747869BAFB675 /* FloorPlan3DPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlan3DPreviewView.swift"; sourceTree = "<group>"; };
+		B3F998A8DBB64C489A57FE1C /* BlueprintDXFExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintDXFExportView.swift"; sourceTree = "<group>"; };
+		F0738011852B4CDC88F3AE59 /* BlueprintAnnotationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintAnnotationView.swift"; sourceTree = "<group>"; };
+		D39E2706D36544D7919119E1 /* BlueprintPNGExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintPNGExportView.swift"; sourceTree = "<group>"; };
+		B2F2B203B84F4D3DA89A88D6 /* FloorPlanARView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlanARView.swift"; sourceTree = "<group>"; };
+		90C56B769F7F4FF48CD4FF1A /* PropertySummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PropertySummaryView.swift"; sourceTree = "<group>"; };
+		D5551B7AE1E34C3AA8C4DA6E /* FloorPlanMeshExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlanMeshExport.swift"; sourceTree = "<group>"; };
+		D5386A53DF184C8BB1D073B3 /* FloorPlanIFCExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlanIFCExport.swift"; sourceTree = "<group>"; };
+		915760F6E711408285A850CA /* ModelExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ModelExportView.swift"; sourceTree = "<group>"; };
+		257E23BA08DD44349D85F259 /* PlanScheduleExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlanScheduleExport.swift"; sourceTree = "<group>"; };
+		0F93786651FD4E1EBEAAAC0B /* LANSyncView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LANSyncView.swift"; sourceTree = "<group>"; };
+		6458F460EB6B435AA6A474B5 /* MeasureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MeasureView.swift"; sourceTree = "<group>"; };
+		AA71052284C6490186D1E145 /* RenovationSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RenovationSummaryView.swift"; sourceTree = "<group>"; };
+		61C94296161D404AB57ED2B0 /* CostEstimateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CostEstimateView.swift"; sourceTree = "<group>"; };
+		9C4011D819664B79A0EEF39A /* PlanChecksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlanChecksView.swift"; sourceTree = "<group>"; };
+		3720FB306C1746649B088D68 /* ScanListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScanListView.swift"; sourceTree = "<group>"; };
+		8E5E561E323D4C6787526E4D /* ScanDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScanDetailView.swift"; sourceTree = "<group>"; };
+		6202D9A0B752499384A86F3E /* USDZPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "USDZPreviewView.swift"; sourceTree = "<group>"; };
+		F2D2C76CF7AD45509A9853C4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		7CE19D5D154A4DBA99C46366 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		A8AC28BA15C4499DBF451D32 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		A6167F4CC6D240AE8FA867ED /* RoomPlan.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = RoomPlan.framework; path = System/Library/Frameworks/RoomPlan.framework; sourceTree = SDKROOT; };
+		2505045554654CA8A80E0E21 /* ARKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ARKit.framework; path = System/Library/Frameworks/ARKit.framework; sourceTree = SDKROOT; };
+		1DBA0D0A743E4E00AC8E48A7 /* SceneKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SceneKit.framework; path = System/Library/Frameworks/SceneKit.framework; sourceTree = SDKROOT; };
+		CC9E883FFA88452C85A73220 /* QuickLook.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuickLook.framework; path = System/Library/Frameworks/QuickLook.framework; sourceTree = SDKROOT; };
+		B7B3FCDAB0544AF58D5129C7 /* PDFKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PDFKit.framework; path = System/Library/Frameworks/PDFKit.framework; sourceTree = SDKROOT; };
+		B7494CDDFFC748D2A51D8253 /* PencilKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PencilKit.framework; path = System/Library/Frameworks/PencilKit.framework; sourceTree = SDKROOT; };
+		0AD24065D76649A799D41BB4 /* PhotosUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PhotosUI.framework; path = System/Library/Frameworks/PhotosUI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		8DA58C4E21704B3BAA669DD7 /* Frameworks */ = {
+		7B12F25A9FB84163B4A3E419 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				339CE0867A1749E2AAAF2C47 /* RoomPlan.framework in Frameworks */,
-				86DCAD07E642472AA9172697 /* ARKit.framework in Frameworks */,
-				78AA3FAC2DC34BDC8F96C6C4 /* SceneKit.framework in Frameworks */,
-				6CDFF16669534450B8F0C7ED /* QuickLook.framework in Frameworks */,
-				8A8D9AEBE9A6495FA8FCF4F3 /* PDFKit.framework in Frameworks */,
-				DADD85E26B144CF3AF761E93 /* PencilKit.framework in Frameworks */,
-				331615D3AE6B4037A939D7D3 /* PhotosUI.framework in Frameworks */,
+				BF208D08589A4D4BBA09FE77 /* RoomPlan.framework in Frameworks */,
+				CD28FFA34403456F96333ED3 /* ARKit.framework in Frameworks */,
+				AF5D8D0E094A49B0907DC787 /* SceneKit.framework in Frameworks */,
+				2B395AF953D046D9955BE135 /* QuickLook.framework in Frameworks */,
+				D1A0E316A0054C5FBFA6A4D0 /* PDFKit.framework in Frameworks */,
+				28F0553BD20A47FF9C2A6BA5 /* PencilKit.framework in Frameworks */,
+				4B80EBFE6656439CAF420E3B /* PhotosUI.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		0083009592EF4EE7AB2D83D3 = {
+		D40B06E521BD40E58B4E2597 = {
 			isa = PBXGroup;
 			children = (
-				BB22477889CF48F7B66A280D /* Lexdar */,
-				C71A4CAF8A3C4465B09CC300 /* Frameworks */,
-				D0C246724B0545999AD7CED1 /* Products */,
+				5E21D2E317D54BB9A1DB5F5A /* Lexdar */,
+				8C3688A4FF4A4A2496799CDD /* Frameworks */,
+				B9272993E5174FDC8F9D910B /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		D0C246724B0545999AD7CED1 /* Products */ = {
+		B9272993E5174FDC8F9D910B /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				3D8F6E4CA1454892A7ED6772 /* Lexdar.app */,
+				3A2CFBD70B994B15809A5101 /* Lexdar.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		C71A4CAF8A3C4465B09CC300 /* Frameworks */ = {
+		8C3688A4FF4A4A2496799CDD /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				44216EEFB8634C11AC89324F /* RoomPlan.framework */,
-				7AABD1D5754E4B24A9FC2308 /* ARKit.framework */,
-				561F6ED1510C43139AF11DCC /* SceneKit.framework */,
-				4117176F62E447008E0F25E0 /* QuickLook.framework */,
-				567249E59F4D4521A52D887C /* PDFKit.framework */,
-				386B82841B8948D792F9C262 /* PencilKit.framework */,
-				E0860EA9007344CCB2349017 /* PhotosUI.framework */,
+				A6167F4CC6D240AE8FA867ED /* RoomPlan.framework */,
+				2505045554654CA8A80E0E21 /* ARKit.framework */,
+				1DBA0D0A743E4E00AC8E48A7 /* SceneKit.framework */,
+				CC9E883FFA88452C85A73220 /* QuickLook.framework */,
+				B7B3FCDAB0544AF58D5129C7 /* PDFKit.framework */,
+				B7494CDDFFC748D2A51D8253 /* PencilKit.framework */,
+				0AD24065D76649A799D41BB4 /* PhotosUI.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		BB22477889CF48F7B66A280D /* Lexdar */ = {
+		5E21D2E317D54BB9A1DB5F5A /* Lexdar */ = {
 			isa = PBXGroup;
 			children = (
-				0533C9E066AE45359E4CE1C4 /* LexdarApp.swift */,
-				DDB8BD51FE814EF3A6857911 /* Models */,
-				1B90C6E0F4A145D7ADCB5AAE /* Scanning */,
-				08CC4B74A34C4910AFDC8D61 /* Views */,
-				95E31E89ED9D4B589A242CA8 /* Preview Content */,
-				3BA9ADB31E2949018112CB5B /* Info.plist */,
-				A1AA7D3DAB5B4AE58F5ADF57 /* Assets.xcassets */,
+				743A744A3EB243F5AB5F0E88 /* LexdarApp.swift */,
+				AE5C0823A55B4B6992F000A6 /* Models */,
+				A390764ED45042F985BE47BF /* Scanning */,
+				FD931A83A8374FEAA76F6385 /* Views */,
+				0133FC8D757940A68B6B8DC0 /* Preview Content */,
+				A8AC28BA15C4499DBF451D32 /* Info.plist */,
+				F2D2C76CF7AD45509A9853C4 /* Assets.xcassets */,
 			);
 			path = Lexdar;
 			sourceTree = "<group>";
 		};
-		DDB8BD51FE814EF3A6857911 /* Models */ = {
+		AE5C0823A55B4B6992F000A6 /* Models */ = {
 			isa = PBXGroup;
 			children = (
-				F00BB6FAA2174E6B9091A8A8 /* ScanProject.swift */,
-				F74C4E4DC5024D898EBE2B18 /* CatalogItem.swift */,
-				0D4BF9653FAB48ACB747C21F /* Catalog.swift */,
-				B089DDB7B87C455E916802D9 /* CatalogExtra.swift */,
-				6BAA1F1E59AC4412BC10A54D /* CostData.swift */,
-				74F5C28557DE41AAA22428F6 /* CostModel.swift */,
-				90C4C0E0BB804E58A48BE515 /* CostService.swift */,
-				E1C43682E71045C3A0C0356A /* RenovationPlan.swift */,
-				D8760F5CDD1C49AEBC597C3B /* ScanStore.swift */,
-				C40F9D5C1C8D46A4B2C33979 /* FloorPlan.swift */,
+				AC63A055A0004DB7AAEDE1F4 /* ScanProject.swift */,
+				D44F75303EA642349E0E474C /* CatalogItem.swift */,
+				B99ABDA66872479181B74F66 /* Catalog.swift */,
+				A5D850D198E741CDA149DA99 /* CatalogExtra.swift */,
+				142BA25E2E964073919F28FB /* CostData.swift */,
+				C2AF3A07EEFB4E779A6C6DD1 /* CostModel.swift */,
+				258D3335505E4BD5ADCFEDEE /* CostService.swift */,
+				5F73E2EBACB8409FA4DD52D9 /* RenovationPlan.swift */,
+				2EA8FC9A06F643729CEBE3BE /* ScanStore.swift */,
+				F51EA2FD78804F33AD6878A9 /* FloorPlan.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
 		};
-		1B90C6E0F4A145D7ADCB5AAE /* Scanning */ = {
+		A390764ED45042F985BE47BF /* Scanning */ = {
 			isa = PBXGroup;
 			children = (
-				47B4181FB68D404D96830BF0 /* RoomCaptureCoordinator.swift */,
-				44949D008BEC434AB101C442 /* RoomCaptureRepresentable.swift */,
-				95B03BED39B44FB3A556FFB3 /* ScanCaptureView.swift */,
-				71C350A4B7124E319C8D9A30 /* RoomSceneBuilder.swift */,
-				D26FA825A5784E50B6D1CBBD /* MaterialTextures.swift */,
-				7606F2F19C264CB4A7CF8553 /* ItemModels.swift */,
-				1621924258314675973D4D50 /* RenovationSceneView.swift */,
-				2486A93985FE47D0A758D26B /* RoomPlanImporter.swift */,
-				3619C120D91F4F7185F5602B /* FloorPlanSceneBuilder.swift */,
-				82273AC0D1084209874A302E /* LiveRoomPreview.swift */,
+				33981337934B4B4AA0E363FC /* RoomCaptureCoordinator.swift */,
+				AC1E41BC060E465CAB421DA7 /* RoomCaptureRepresentable.swift */,
+				D71BACDCE00B4F4BA3335AB6 /* ScanCaptureView.swift */,
+				A2D52DFAB5684A61A9062F1A /* RoomSceneBuilder.swift */,
+				525726F473F344ACBEF27CBF /* MaterialTextures.swift */,
+				9033B9687E254D2EA24A7A49 /* ItemModels.swift */,
+				10AA232B207F4F1D9E3097B7 /* Room3DViewer.swift */,
+				40E7335093E14D6AABBF8E79 /* RenovationSceneView.swift */,
+				CEB041ED90424DCDB8A9EFE1 /* RoomPlanImporter.swift */,
+				4554D78A16FF4C908D527F99 /* FloorPlanSceneBuilder.swift */,
+				796F94F2978642F28F09AC7B /* LiveRoomPreview.swift */,
 			);
 			path = Scanning;
 			sourceTree = "<group>";
 		};
-		08CC4B74A34C4910AFDC8D61 /* Views */ = {
+		FD931A83A8374FEAA76F6385 /* Views */ = {
 			isa = PBXGroup;
 			children = (
-				D74A5DCFC68F438BAD9530E3 /* FloorPlanView.swift */,
-				62D902CFA52B435DB0FA8AA2 /* CatalogBrowserView.swift */,
-				9749605BBD724038ACF46A64 /* RenovationEditorView.swift */,
-				4659E47C292A4E61A922B90A /* BlueprintLayout.swift */,
-				A1157D188FA94ED796035F59 /* BlueprintView.swift */,
-				382C07FF9C674D438865AA78 /* BlueprintEditorView.swift */,
-				60D081B8F3B14FD8A550D689 /* BlueprintPDFExportView.swift */,
-				259A7C6B3A5D4675BDF5AF3B /* FloorPlanListView.swift */,
-				60567479EFF048188845C750 /* FloorPlan3DPreviewView.swift */,
-				E8A44B5CC1BC4C648B718644 /* BlueprintDXFExportView.swift */,
-				061CDCF39D1041509A940B86 /* BlueprintAnnotationView.swift */,
-				17A71AD76A0E436780BBD354 /* BlueprintPNGExportView.swift */,
-				453635F56CB842ACA0156D63 /* FloorPlanARView.swift */,
-				0C2FA23A9AC84622B928A802 /* PropertySummaryView.swift */,
-				31E3B35413F04BDAB09A9B01 /* FloorPlanMeshExport.swift */,
-				950B297966B0481980FF6424 /* FloorPlanIFCExport.swift */,
-				9CB997E30FD7412A8975BAA2 /* ModelExportView.swift */,
-				F9DDDACCA2B24567920865C5 /* PlanScheduleExport.swift */,
-				9B4EB389AC1C45F68EBFC790 /* LANSyncView.swift */,
-				8758802DCD724007A4BBAE78 /* MeasureView.swift */,
-				17E40ABE2AF64C0E8B456762 /* RenovationSummaryView.swift */,
-				2CD1517B03854DBA9BAAAA7B /* CostEstimateView.swift */,
-				A1CAC4295C894B418CB0BB98 /* PlanChecksView.swift */,
-				2D474194F90448F8BEAD4D78 /* ScanListView.swift */,
-				C253DDCA8E8A4E41A5F9CB03 /* ScanDetailView.swift */,
-				07F31FF0C3C04307A278E83C /* USDZPreviewView.swift */,
+				D12459CDA6DE4EB1863BA0B1 /* FloorPlanView.swift */,
+				2278A3A26F06447A98EE7C90 /* CatalogBrowserView.swift */,
+				80686A9235A3481098720BFE /* RenovationEditorView.swift */,
+				69FB5F395CB84A84AD7E5D70 /* BlueprintLayout.swift */,
+				26BFF220DE3842A384BB21C3 /* BlueprintView.swift */,
+				05B41ABCB3B4438E964A95D5 /* BlueprintEditorView.swift */,
+				B5CBD3F9F6664AAAB5CEA937 /* BlueprintPDFExportView.swift */,
+				F4A7FB99628F41D4A1B015F0 /* FloorPlanListView.swift */,
+				95EF743B320747869BAFB675 /* FloorPlan3DPreviewView.swift */,
+				B3F998A8DBB64C489A57FE1C /* BlueprintDXFExportView.swift */,
+				F0738011852B4CDC88F3AE59 /* BlueprintAnnotationView.swift */,
+				D39E2706D36544D7919119E1 /* BlueprintPNGExportView.swift */,
+				B2F2B203B84F4D3DA89A88D6 /* FloorPlanARView.swift */,
+				90C56B769F7F4FF48CD4FF1A /* PropertySummaryView.swift */,
+				D5551B7AE1E34C3AA8C4DA6E /* FloorPlanMeshExport.swift */,
+				D5386A53DF184C8BB1D073B3 /* FloorPlanIFCExport.swift */,
+				915760F6E711408285A850CA /* ModelExportView.swift */,
+				257E23BA08DD44349D85F259 /* PlanScheduleExport.swift */,
+				0F93786651FD4E1EBEAAAC0B /* LANSyncView.swift */,
+				6458F460EB6B435AA6A474B5 /* MeasureView.swift */,
+				AA71052284C6490186D1E145 /* RenovationSummaryView.swift */,
+				61C94296161D404AB57ED2B0 /* CostEstimateView.swift */,
+				9C4011D819664B79A0EEF39A /* PlanChecksView.swift */,
+				3720FB306C1746649B088D68 /* ScanListView.swift */,
+				8E5E561E323D4C6787526E4D /* ScanDetailView.swift */,
+				6202D9A0B752499384A86F3E /* USDZPreviewView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
 		};
-		95E31E89ED9D4B589A242CA8 /* Preview Content */ = {
+		0133FC8D757940A68B6B8DC0 /* Preview Content */ = {
 			isa = PBXGroup;
 			children = (
-				FBAB63EA9F464D7AB1D7F807 /* Preview Assets.xcassets */,
+				7CE19D5D154A4DBA99C46366 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
 			sourceTree = "<group>";
@@ -267,13 +270,13 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		4358363A284241739734499E /* Lexdar */ = {
+		D7633E21A24B4EA5BF19AD68 /* Lexdar */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 8068C731BB29482D9B1F8629 /* Build configuration list for PBXNativeTarget "Lexdar" */;
+			buildConfigurationList = 4ED099DBC2634E229AB47CF4 /* Build configuration list for PBXNativeTarget "Lexdar" */;
 			buildPhases = (
-				F23B0F9230C047E98265A209 /* Sources */,
-				8DA58C4E21704B3BAA669DD7 /* Frameworks */,
-				0D92011C021843398907B2A0 /* Resources */,
+				871949C5C4414A9B89270537 /* Sources */,
+				7B12F25A9FB84163B4A3E419 /* Frameworks */,
+				7EBEE7790A7A4C3C87EB8481 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -281,25 +284,25 @@
 			);
 			name = Lexdar;
 			productName = Lexdar;
-			productReference = 3D8F6E4CA1454892A7ED6772 /* Lexdar.app */;
+			productReference = 3A2CFBD70B994B15809A5101 /* Lexdar.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		6892A97E9ECA48349CCDF55F /* Project object */ = {
+		825461BD115C4FF9A17D7F5A /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1540;
 				LastUpgradeCheck = 1540;
 				TargetAttributes = {
-					4358363A284241739734499E = {
+					D7633E21A24B4EA5BF19AD68 = {
 						CreatedOnToolsVersion = 15.4;
 					};
 				};
 			};
-			buildConfigurationList = 07BE9033731A447D87014ED3 /* Build configuration list for PBXProject "Lexdar" */;
+			buildConfigurationList = 52019F64537E4A00BFF89525 /* Build configuration list for PBXProject "Lexdar" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -307,87 +310,88 @@
 				en,
 				Base,
 			);
-			mainGroup = 0083009592EF4EE7AB2D83D3;
-			productRefGroup = D0C246724B0545999AD7CED1 /* Products */;
+			mainGroup = D40B06E521BD40E58B4E2597;
+			productRefGroup = B9272993E5174FDC8F9D910B /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				4358363A284241739734499E /* Lexdar */,
+				D7633E21A24B4EA5BF19AD68 /* Lexdar */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		0D92011C021843398907B2A0 /* Resources */ = {
+		7EBEE7790A7A4C3C87EB8481 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				004AD53EBF444DA3B2AA3F70 /* Assets.xcassets in Resources */,
-				8A570B4F53B64130AC8E2D04 /* Preview Assets.xcassets in Resources */,
+				888D601B3F1941C2BEE7264A /* Assets.xcassets in Resources */,
+				C0BE8281EDE24821857E7264 /* Preview Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		F23B0F9230C047E98265A209 /* Sources */ = {
+		871949C5C4414A9B89270537 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				EEBDDD0F8B2D46D69B86B90C /* LexdarApp.swift in Sources */,
-				17227B3AFFBB4DAD9312FE9A /* ScanProject.swift in Sources */,
-				B6C8EB889AA8420ABDA9F320 /* CatalogItem.swift in Sources */,
-				D2733609301642B6AC534D8B /* Catalog.swift in Sources */,
-				5DB87CFC240D42879D9D9E86 /* CatalogExtra.swift in Sources */,
-				780124727A2248DCB8B60C8B /* CostData.swift in Sources */,
-				637D092F27F54694990BDE0F /* CostModel.swift in Sources */,
-				322BF0CA94684E7ABC1E0FA6 /* CostService.swift in Sources */,
-				2329EECA0CC2433DAEE1C171 /* RenovationPlan.swift in Sources */,
-				E0CB2CC9BA724DA2A3C7E866 /* ScanStore.swift in Sources */,
-				B013B6E4F2A040B2AC56CD8C /* FloorPlan.swift in Sources */,
-				6CF8E39486D748A6A63F1D64 /* RoomCaptureCoordinator.swift in Sources */,
-				6F970CC1C85546B6A4554477 /* RoomCaptureRepresentable.swift in Sources */,
-				2C8D1796619B4EC68799836D /* ScanCaptureView.swift in Sources */,
-				053131C936D54456BD87A4EA /* RoomSceneBuilder.swift in Sources */,
-				A1C36BD08E09410F9B448992 /* MaterialTextures.swift in Sources */,
-				A2A2FD62E0B6486ABD45150A /* ItemModels.swift in Sources */,
-				CE2BF4B25F104FFE9C71F869 /* RenovationSceneView.swift in Sources */,
-				F6E172CD43F94C51805F19B1 /* RoomPlanImporter.swift in Sources */,
-				6BE4C75D3D1E481F9F6C977E /* FloorPlanSceneBuilder.swift in Sources */,
-				03220FAB07F54FE2A6C5F5AC /* LiveRoomPreview.swift in Sources */,
-				82A3FA803521466C9044B324 /* FloorPlanView.swift in Sources */,
-				A8CDFFAA96AF4552AC6754DB /* CatalogBrowserView.swift in Sources */,
-				67DECE22D1CF49AEAFD8A9BD /* RenovationEditorView.swift in Sources */,
-				D5F94F8C6CD24F9CA4BD3048 /* BlueprintLayout.swift in Sources */,
-				F735E4E90512463FB2B3E7EB /* BlueprintView.swift in Sources */,
-				4DADBBC5C1C0473487D1430A /* BlueprintEditorView.swift in Sources */,
-				0A34498EC93A47459030B989 /* BlueprintPDFExportView.swift in Sources */,
-				3ABA903CBF3D4A2DA23F2F9E /* FloorPlanListView.swift in Sources */,
-				C10B70F87B8D466EB48CA4BB /* FloorPlan3DPreviewView.swift in Sources */,
-				BC8CA5FCE2DD4FB5BECCEDA4 /* BlueprintDXFExportView.swift in Sources */,
-				8DB9205DC0094A3086ED3B96 /* BlueprintAnnotationView.swift in Sources */,
-				2BBFA7B386F046ED9B1E702D /* BlueprintPNGExportView.swift in Sources */,
-				87F34B99F060486F8169F6EF /* FloorPlanARView.swift in Sources */,
-				4480BCFD90F9411C903510D8 /* PropertySummaryView.swift in Sources */,
-				B742FA9EA1744B5190209F9D /* FloorPlanMeshExport.swift in Sources */,
-				C43992AAAD2647C99183EF7A /* FloorPlanIFCExport.swift in Sources */,
-				374D67BD87A143CA9AFDE5CA /* ModelExportView.swift in Sources */,
-				37EE6CEEAA734EFBA7D8732B /* PlanScheduleExport.swift in Sources */,
-				3A2D2520887E4C90A2742E93 /* LANSyncView.swift in Sources */,
-				684317FB6626430B9F7BA1B4 /* MeasureView.swift in Sources */,
-				8B59A427104E465DAF4C6223 /* RenovationSummaryView.swift in Sources */,
-				60FBE8AC50514783A4310E9D /* CostEstimateView.swift in Sources */,
-				1E6E79FF4F284F8F8BFA3642 /* PlanChecksView.swift in Sources */,
-				DB146FFD15E4449B8D999F3C /* ScanListView.swift in Sources */,
-				888FADC4C1A74E0D8C98E748 /* ScanDetailView.swift in Sources */,
-				B050FF2F44DE4EE782A0BA8B /* USDZPreviewView.swift in Sources */,
+				3BAC02E85ECB447490953629 /* LexdarApp.swift in Sources */,
+				F46A36D326F34567B4FEAAEA /* ScanProject.swift in Sources */,
+				98F05D8AB660420796C72D9D /* CatalogItem.swift in Sources */,
+				30D2E4CF386E40A4B11896B6 /* Catalog.swift in Sources */,
+				4D101CC405AF4E1588D3E2D5 /* CatalogExtra.swift in Sources */,
+				575CB950EEF44BABAD2403A0 /* CostData.swift in Sources */,
+				2F9E2BF622874728BCEC2E2B /* CostModel.swift in Sources */,
+				7DBCE8F3049E4CA8B54C3A6A /* CostService.swift in Sources */,
+				F6DA408EA9634C8BB1C8FB98 /* RenovationPlan.swift in Sources */,
+				4C4838CADBFD448BAE96F6C7 /* ScanStore.swift in Sources */,
+				E540C96770E041ED9BCA8A2A /* FloorPlan.swift in Sources */,
+				7667CE89DF3F41EEA2ADF01E /* RoomCaptureCoordinator.swift in Sources */,
+				01CCF799A4AD45A99A7E5831 /* RoomCaptureRepresentable.swift in Sources */,
+				903917E53C6541EC8CAD46FB /* ScanCaptureView.swift in Sources */,
+				6598B1890B7F4834A7052A62 /* RoomSceneBuilder.swift in Sources */,
+				6E02BFC4CC994E2185DF903D /* MaterialTextures.swift in Sources */,
+				C901A0EAAB8443A78031A8C1 /* ItemModels.swift in Sources */,
+				E02AB3AE9DBA4BA780484E1D /* Room3DViewer.swift in Sources */,
+				CC4F98AE6947411C985CC0B1 /* RenovationSceneView.swift in Sources */,
+				9A9B120FFED04449955E0B1B /* RoomPlanImporter.swift in Sources */,
+				31B6CA6EF51E4BDE98CE10B4 /* FloorPlanSceneBuilder.swift in Sources */,
+				9D89A60125C34814BE19E0E3 /* LiveRoomPreview.swift in Sources */,
+				89AEF956F2A44F63B47EBBE0 /* FloorPlanView.swift in Sources */,
+				F929A0D227104AFB9BF5CBC4 /* CatalogBrowserView.swift in Sources */,
+				E3A6A026FB044B0DA34AE141 /* RenovationEditorView.swift in Sources */,
+				28C31DD6CB1546B5A637C0FD /* BlueprintLayout.swift in Sources */,
+				8D9382C53FD54BFAA698DC98 /* BlueprintView.swift in Sources */,
+				F9183B7CD0EA41AAB6C5DB79 /* BlueprintEditorView.swift in Sources */,
+				D5DA9C1069FD4987AC74FCAC /* BlueprintPDFExportView.swift in Sources */,
+				122A2E2BA15A4B55BC2D727A /* FloorPlanListView.swift in Sources */,
+				B31F87ECB800417887EA3925 /* FloorPlan3DPreviewView.swift in Sources */,
+				EABBFB5421C14E868DB77A38 /* BlueprintDXFExportView.swift in Sources */,
+				80607AE9E26C4AF9BC697FB9 /* BlueprintAnnotationView.swift in Sources */,
+				B2DDBBA11F4C4D5DB2145C34 /* BlueprintPNGExportView.swift in Sources */,
+				072937E4A35C42C2922C9218 /* FloorPlanARView.swift in Sources */,
+				DC00817465C84B659F9FB9E6 /* PropertySummaryView.swift in Sources */,
+				9C7EDE467F334784A072A01C /* FloorPlanMeshExport.swift in Sources */,
+				7CA70A709A104BC59D2AD29C /* FloorPlanIFCExport.swift in Sources */,
+				FA253D19CAA34450854C1617 /* ModelExportView.swift in Sources */,
+				03536328D790480580C6F570 /* PlanScheduleExport.swift in Sources */,
+				C2BBE234E239486696C18DF8 /* LANSyncView.swift in Sources */,
+				15A1D63B959F45EA8EDC6FE2 /* MeasureView.swift in Sources */,
+				930D8CA9554C49C6BEA7E7A7 /* RenovationSummaryView.swift in Sources */,
+				EC77E72618B6493A99D3AAEE /* CostEstimateView.swift in Sources */,
+				C5C886DBA93E41DC9D6F8341 /* PlanChecksView.swift in Sources */,
+				C231D22E960B4A238CFC198C /* ScanListView.swift in Sources */,
+				27A25771C9CB41BD9231CA67 /* ScanDetailView.swift in Sources */,
+				E2DB4526BD21494B8955D0C3 /* USDZPreviewView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		983021B1003541419188D773 /* Debug */ = {
+		8ABE13B648A14139AEEE3BF6 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 
@@ -450,7 +454,7 @@
 			};
 			name = Debug;
 		};
-		EF23E2AF1B314A0E9BFB4024 /* Release */ = {
+		FE026EC32B694013B175C94B /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 
@@ -506,7 +510,7 @@
 			};
 			name = Release;
 		};
-		03149B461DA048378C40C89A /* Debug */ = {
+		C12F051A9340432C99AC9D50 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 
@@ -538,7 +542,7 @@
 			};
 			name = Debug;
 		};
-		16FA9957AB234D72BCF6215C /* Release */ = {
+		0A4461E3B32F4191936277A8 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 
@@ -573,20 +577,20 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		07BE9033731A447D87014ED3 /* Build configuration list for PBXProject "Lexdar" */ = {
+		52019F64537E4A00BFF89525 /* Build configuration list for PBXProject "Lexdar" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				983021B1003541419188D773 /* Debug */,
-				EF23E2AF1B314A0E9BFB4024 /* Release */,
+				8ABE13B648A14139AEEE3BF6 /* Debug */,
+				FE026EC32B694013B175C94B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8068C731BB29482D9B1F8629 /* Build configuration list for PBXNativeTarget "Lexdar" */ = {
+		4ED099DBC2634E229AB47CF4 /* Build configuration list for PBXNativeTarget "Lexdar" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				03149B461DA048378C40C89A /* Debug */,
-				16FA9957AB234D72BCF6215C /* Release */,
+				C12F051A9340432C99AC9D50 /* Debug */,
+				0A4461E3B32F4191936277A8 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -594,5 +598,5 @@
 /* End XCConfigurationList section */
 
 	};
-	rootObject = 6892A97E9ECA48349CCDF55F /* Project object */;
+	rootObject = 825461BD115C4FF9A17D7F5A /* Project object */;
 }

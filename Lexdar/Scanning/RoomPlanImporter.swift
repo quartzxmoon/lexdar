@@ -24,13 +24,78 @@ enum RoomPlanImporter {
         openings += room.windows.map { makeOpening($0, kind: .window, walls: room.walls) }
         openings += room.openings.map { makeOpening($0, kind: .opening, walls: room.walls) }
 
-        let rooms = room.floors.enumerated().map { index, floor -> FloorPlanRoom in
-            let polygon = floor.polygonCorners.map { SIMD2<Float>($0.x, $0.z) }
-            return FloorPlanRoom(id: floor.identifier, name: "Room \(index + 1)", polygon: polygon)
+        var rooms: [FloorPlanRoom] = []
+        for floor in room.floors {
+            let polygon = worldCorners(of: floor)
+            if area(of: polygon) > 0.5 {
+                rooms.append(FloorPlanRoom(id: floor.identifier, name: "Room \(rooms.count + 1)", polygon: polygon))
+            }
+        }
+        if rooms.isEmpty {
+            // No usable floor surface: outline the room from the wall ends.
+            let outline = hull(of: walls.flatMap { [$0.start, $0.end] })
+            if area(of: outline) > 0.5 {
+                rooms.append(FloorPlanRoom(name: "Room 1", polygon: outline))
+            }
         }
 
         return FloorPlan(name: name, source: .lidarScan(scanID: scanID),
                           walls: walls, openings: openings, rooms: rooms)
+    }
+
+    // MARK: - Floor geometry
+
+    /// A floor's outline in world space, top-down. RoomPlan gives
+    /// `polygonCorners` in the surface's own coordinates, so they have to go
+    /// through the surface's transform; using them as-is flattens every floor
+    /// to a line (which is how rooms ended up as 0 sq ft).
+    static func worldCorners(of floor: CapturedRoom.Surface) -> [SIMD2<Float>] {
+        let t = floor.transform
+        return floor.polygonCorners.map { corner in
+            let world = t * SIMD4<Float>(corner.x, corner.y, corner.z, 1)
+            return SIMD2<Float>(world.x, world.z)
+        }
+    }
+
+    static func area(of polygon: [SIMD2<Float>]) -> Float {
+        guard polygon.count >= 3 else { return 0 }
+        var sum: Float = 0
+        for i in 0..<polygon.count {
+            let a = polygon[i], b = polygon[(i + 1) % polygon.count]
+            sum += a.x * b.y - b.x * a.y
+        }
+        return abs(sum) / 2
+    }
+
+    /// Floor area in square meters, from the outline when it is usable and
+    /// from the surface's two largest dimensions otherwise.
+    static func area(of floor: CapturedRoom.Surface) -> Float {
+        let fromOutline = area(of: worldCorners(of: floor))
+        if fromOutline > 0.5 { return fromOutline }
+        let d = [floor.dimensions.x, floor.dimensions.y, floor.dimensions.z].sorted(by: >)
+        return d[0] * d[1]
+    }
+
+    /// Convex outline of a set of points (monotone chain).
+    static func hull(of points: [SIMD2<Float>]) -> [SIMD2<Float>] {
+        let pts = points.sorted { $0.x == $1.x ? $0.y < $1.y : $0.x < $1.x }
+        guard pts.count >= 3 else { return pts }
+        func cross(_ o: SIMD2<Float>, _ a: SIMD2<Float>, _ b: SIMD2<Float>) -> Float {
+            (a.x - o.x) * (b.y - o.y) - (a.y - o.y) * (b.x - o.x)
+        }
+        var lower: [SIMD2<Float>] = []
+        for p in pts {
+            while lower.count >= 2 && cross(lower[lower.count - 2], lower[lower.count - 1], p) <= 0 { lower.removeLast() }
+            lower.append(p)
+        }
+        var upper: [SIMD2<Float>] = []
+        for p in pts.reversed() {
+            while upper.count >= 2 && cross(upper[upper.count - 2], upper[upper.count - 1], p) <= 0 { upper.removeLast() }
+            upper.append(p)
+        }
+        lower.removeLast()
+        upper.removeLast()
+        return lower + upper
     }
 
     private static func topDownEndpoints(of surface: CapturedRoom.Surface) -> (SIMD2<Float>, SIMD2<Float>) {

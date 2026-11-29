@@ -228,6 +228,18 @@ objects appear in 3D as they are found. It hides itself when scanning stops
   empty plan so the original scan can be compared with the plan; editing is paused while
   Before is shown.
 
+## Floors
+
+> ⚠️ `CapturedRoom.Surface.polygonCorners` are in the surface's own coordinate space, not
+> world space. Reading `x` and `z` straight from them flattens every floor into a line
+> (rooms showed as 0 sq ft). Always go through `RoomPlanImporter.worldCorners(of:)`, which
+> applies the surface transform; `RoomPlanImporter.area(of:)` and `RoomSceneBuilder.floorNode`
+> are built on it. A floor's `dimensions` axes were also guessed wrong before, so floor area
+> and the 3D floor now come from the outline, with a wall-end outline as fallback.
+
+The scan screen's "View in 3D" (`Room3DViewer`) uses the app's own scene builder; Apple's
+plain Quick Look model is kept as "AR Preview". Compile-checked in CI only.
+
 ## Multi-room scanning
 
 Open-plan spaces collapse to the first closed room in RoomPlan's processed result.

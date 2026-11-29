@@ -68,11 +68,19 @@ struct ScanDetailView: View {
 
             Section("3D Model") {
                 NavigationLink {
-                    USDZPreviewView(url: store.modelURL(for: project))
+                    Room3DViewer(room: room, showObjects: current.showsDetectedObjects)
+                        .ignoresSafeArea(edges: .bottom)
                         .navigationTitle("3D Model")
                         .navigationBarTitleDisplayMode(.inline)
                 } label: {
-                    Label("View / AR Preview", systemImage: "arkit")
+                    Label("View in 3D", systemImage: "cube.transparent")
+                }
+                NavigationLink {
+                    USDZPreviewView(url: store.modelURL(for: project))
+                        .navigationTitle("AR Preview")
+                        .navigationBarTitleDisplayMode(.inline)
+                } label: {
+                    Label("AR Preview (Apple Quick Look)", systemImage: "arkit")
                 }
             }
 

@@ -103,7 +103,7 @@ private struct RenovationPDFRenderer {
         y += 16
 
         y = drawHeading("Overview", at: y)
-        let totalArea = room.floors.reduce(0.0) { $0 + Double($1.dimensions.x * $1.dimensions.z) }
+        let totalArea = room.floors.reduce(0.0) { $0 + Double(RoomPlanImporter.area(of: $1)) }
         y = drawText("Floor area: \(String(format: "%.0f", totalArea * 10.7639)) sq ft (\(String(format: "%.1f", totalArea)) m²)", at: y)
         y = drawText("Walls in original scan: \(room.walls.count)", at: y)
         y = drawText("Walls removed in this plan: \(plan.removedWallIDs.count)", at: y)

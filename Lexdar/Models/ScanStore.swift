@@ -116,7 +116,7 @@ final class ScanStore: ObservableObject {
     /// and floor-plan regeneration, and records the metadata entry.
     func saveNewScan(name: String, room: CapturedRoom, includeObjects: Bool = true) async throws -> ScanProject {
         let area = room.floors.reduce(0.0) { partial, floor in
-            partial + Double(floor.dimensions.x * floor.dimensions.z)
+            partial + Double(RoomPlanImporter.area(of: floor))
         }
         let project = ScanProject(name: name, floorAreaSquareMeters: area > 0 ? area : nil,
                                   includeObjects: includeObjects)

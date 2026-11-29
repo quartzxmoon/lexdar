@@ -15,10 +15,14 @@ enum RoomSceneBuilder {
         let scene = SCNScene()
         let root = scene.rootNode
 
+        var drewFloor = false
         for floor in room.floors {
-            root.addChildNode(floorNode(for: floor, plan: plan))
+            if let node = floorNode(for: floor, plan: plan) {
+                root.addChildNode(node)
+                drewFloor = true
+            }
         }
-        if room.floors.isEmpty {
+        if !drewFloor {
             root.addChildNode(syntheticFloorNode(for: bounds(of: room), plan: plan))
         }
         for wall in room.walls where !plan.removedWallIDs.contains(wall.identifier) {
@@ -175,15 +179,31 @@ enum RoomSceneBuilder {
         return node
     }
 
-    private static func floorNode(for floor: CapturedRoom.Surface, plan: RenovationPlan) -> SCNNode {
-        let geometry = SCNBox(width: CGFloat(floor.dimensions.x), height: 0.03,
-                               length: CGFloat(floor.dimensions.z), chamferRadius: 0)
-        let material = surfaceMaterial(plan.material(for: floor.identifier), fallback: UIColor(white: 0.85, alpha: 1),
-                                       width: floor.dimensions.x, height: floor.dimensions.z)
-        geometry.materials = [material]
+    /// The floor, drawn from its real outline (see `RoomPlanImporter.worldCorners`)
+    /// rather than a box guessed from its dimensions. Nil when RoomPlan gave no
+    /// usable outline, in which case the caller falls back to a floor slab.
+    private static func floorNode(for floor: CapturedRoom.Surface, plan: RenovationPlan) -> SCNNode? {
+        let corners = RoomPlanImporter.worldCorners(of: floor)
+        guard corners.count >= 3, RoomPlanImporter.area(of: corners) > 0.5 else { return nil }
+
+        let path = UIBezierPath()
+        // Path y is the negative of world z: the shape is stood up by -90 degrees about x below.
+        path.move(to: CGPoint(x: CGFloat(corners[0].x), y: CGFloat(-corners[0].y)))
+        for c in corners.dropFirst() { path.addLine(to: CGPoint(x: CGFloat(c.x), y: CGFloat(-c.y))) }
+        path.close()
+        let geometry = SCNShape(path: path, extrusionDepth: 0.03)
+
+        let xs = corners.map(\.x), zs = corners.map(\.y)
+        let width = (xs.max() ?? 1) - (xs.min() ?? 0)
+        let depth = (zs.max() ?? 1) - (zs.min() ?? 0)
+        geometry.materials = [surfaceMaterial(plan.material(for: floor.identifier), fallback: UIColor(white: 0.85, alpha: 1),
+                                              width: width, height: depth)]
+
         let node = SCNNode(geometry: geometry)
         node.name = "floor:\(floor.identifier.uuidString)"
-        node.simdTransform = floor.transform
+        node.eulerAngles = SCNVector3(-Float.pi / 2, 0, 0)
+        // Put the top face at the floor's height.
+        node.position = SCNVector3(0, floor.transform.columns.3.y - node.boundingBox.max.z, 0)
         return node
     }
 

@@ -323,7 +323,7 @@ enum CostEstimator {
             if override.surfaceID == RoomSceneBuilder.syntheticFloorID {
                 area = Double((bounds.maxX - bounds.minX) * (bounds.maxZ - bounds.minZ))
             } else if let floor = room.floors.first(where: { $0.identifier == override.surfaceID }) {
-                area = Double(floor.dimensions.x * floor.dimensions.z)
+                area = Double(RoomPlanImporter.area(of: floor))
             } else if let wall = room.walls.first(where: { $0.identifier == override.surfaceID }),
                       !plan.removedWallIDs.contains(wall.identifier) {
                 area = Double(wall.dimensions.x * wall.dimensions.y)

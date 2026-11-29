@@ -14,7 +14,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "4358363A284241739734499E"
+               BlueprintIdentifier = "D7633E21A24B4EA5BF19AD68"
                BuildableName = "Lexdar.app"
                BlueprintName = "Lexdar"
                ReferencedContainer = "container:Lexdar.xcodeproj">
@@ -36,7 +36,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "4358363A284241739734499E"
+            BlueprintIdentifier = "D7633E21A24B4EA5BF19AD68"
             BuildableName = "Lexdar.app"
             BlueprintName = "Lexdar"
             ReferencedContainer = "container:Lexdar.xcodeproj">
@@ -53,7 +53,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "4358363A284241739734499E"
+            BlueprintIdentifier = "D7633E21A24B4EA5BF19AD68"
             BuildableName = "Lexdar.app"
             BlueprintName = "Lexdar"
             ReferencedContainer = "container:Lexdar.xcodeproj">
