@@ -257,6 +257,7 @@ struct RenovationSceneView: UIViewRepresentable {
             let placed = parent.plan.addItem(item.id, at: SIMD3<Float>(spot.x, y, spot.z))
             parent.selectedPlacedItemID = placed.id
             parent.tool = .inspect
+            flash("\(item.name) placed. Drag to move, pinch to resize, twist to turn.")
         }
 
         // MARK: - Tap
@@ -271,6 +272,27 @@ struct RenovationSceneView: UIViewRepresentable {
                 current = n.parent
             }
             return nil
+        }
+
+        /// Shows a short message over the scene and clears it after a moment, so
+        /// every tap says what it did (or why it did nothing).
+        func flash(_ text: String) {
+            parent.hudText = text
+            Task { @MainActor [weak self] in
+                try? await Task.sleep(for: .seconds(2.5))
+                if self?.parent.hudText == text { self?.parent.hudText = nil }
+            }
+        }
+
+        private static func contains(_ p: SIMD2<Float>, in polygon: [SIMD2<Float>]) -> Bool {
+            var inside = false
+            var j = polygon.count - 1
+            for i in 0..<polygon.count {
+                let a = polygon[i], b = polygon[j]
+                if (a.y > p.y) != (b.y > p.y), p.x < (b.x - a.x) * (p.y - a.y) / (b.y - a.y) + a.x { inside.toggle() }
+                j = i
+            }
+            return inside
         }
 
         @objc func handleTap(_ gesture: UITapGestureRecognizer) {
@@ -291,24 +313,56 @@ struct RenovationSceneView: UIViewRepresentable {
             case .removeWalls:
                 if let id = firstID("newwall:") {
                     parent.plan.removeAddedWall(id)
+                    flash("New wall deleted")
                 } else if let id = firstID("wall:") {
                     parent.plan.toggleWallRemoved(id)
+                    flash(parent.plan.removedWallIDs.contains(id) ? "Wall removed (tap again to bring it back)" : "Wall restored")
+                } else {
+                    flash("Tap directly on a wall")
                 }
 
             case .paintFloor:
-                guard let itemID = parent.activeCatalogItemID, let id = firstID("floor:") else { return }
-                parent.plan.setMaterial(surfaceID: id, catalogItemID: itemID)
+                guard let itemID = parent.activeCatalogItemID, let item = Catalog.item(id: itemID) else {
+                    flash("Choose a flooring first (tap Floor Material)")
+                    return
+                }
+                var target = firstID("floor:")
+                if target == nil, let spot = floorPoint(at: point, planeY: levelFloorY) {
+                    // Nothing hit directly: use the floor under the finger, or the main floor.
+                    let p = SIMD2<Float>(spot.x, spot.z)
+                    target = parent.room.floors.first { floor in
+                        let outline = RoomPlanImporter.worldCorners(of: floor)
+                        return outline.count >= 3 && Self.contains(p, in: outline)
+                    }?.identifier
+                    // Only floors that are actually drawn can show the new finish.
+                    if target == nil {
+                        target = parent.room.floors.first { RoomPlanImporter.area(of: RoomPlanImporter.worldCorners(of: $0)) > 0.5 }?.identifier
+                    }
+                    if target == nil { target = RoomSceneBuilder.syntheticFloorID }
+                }
+                if let id = target {
+                    parent.plan.setMaterial(surfaceID: id, catalogItemID: itemID)
+                    flash("Floor changed to \(item.name)")
+                } else {
+                    flash("Tap the floor")
+                }
 
             case .paintWall:
-                guard let itemID = parent.activeCatalogItemID else { return }
+                guard let itemID = parent.activeCatalogItemID, let item = Catalog.item(id: itemID) else {
+                    flash("Choose a finish first (tap Wall Finish)")
+                    return
+                }
                 // The first wall-like thing under the finger, front to back.
+                var applied = false
                 for name in tags {
                     let prefix = name.hasPrefix("newwall:") ? "newwall:" : (name.hasPrefix("wall:") ? "wall:" : nil)
                     if let prefix, let id = UUID(uuidString: String(name.dropFirst(prefix.count))) {
                         parent.plan.setMaterial(surfaceID: id, catalogItemID: itemID)
+                        applied = true
                         break
                     }
                 }
+                flash(applied ? "Wall changed to \(item.name)" : "Tap directly on a wall")
 
             case .drawWall, .place:
                 break

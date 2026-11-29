@@ -240,6 +240,15 @@ objects appear in 3D as they are found. It hides itself when scanning stops
 The scan screen's "View in 3D" (`Room3DViewer`) uses the app's own scene builder; Apple's
 plain Quick Look model is kept as "AR Preview". Compile-checked in CI only.
 
+## Tap feedback
+
+Every finish, wall, and placement tap in the renovation scene calls `Coordinator.flash`, a
+short on-screen message saying what happened ("Floor changed to ...", "Tap directly on a
+wall", "Choose a flooring first"). When a finish tap hits no floor node it falls back to the
+floor under the finger, then the first drawn floor, then the synthetic floor, so finishes
+still apply when hit-testing misses. These messages are also the quickest way to see from a
+screenshot where a tool is failing on a real device.
+
 ## Multi-room scanning
 
 Open-plan spaces collapse to the first closed room in RoomPlan's processed result.
