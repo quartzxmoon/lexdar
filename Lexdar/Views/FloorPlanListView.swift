@@ -48,10 +48,18 @@ struct FloorPlanListView: View {
                         Button { showMeasure = true } label: {
                             Label("Measure (AR tape)", systemImage: "ruler")
                         }
-                        NavigationLink {
-                            LANSyncView()
-                        } label: {
-                            Label("Sync to Desktop", systemImage: "arrow.up.circle")
+                        if LANSyncView.isEnabled {
+                            NavigationLink {
+                                LANSyncView()
+                            } label: {
+                                Label("Sync to Desktop", systemImage: "arrow.up.circle")
+                            }
+                        } else {
+                            // Switched off until the transfer is encrypted and the token is kept in the Keychain.
+                            Button {} label: {
+                                Label("Sync to Desktop (off for security)", systemImage: "lock.fill")
+                            }
+                            .disabled(true)
                         }
                     } label: {
                         Image(systemName: "ellipsis.circle")

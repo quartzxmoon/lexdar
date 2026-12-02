@@ -40,6 +40,7 @@ repository. The rules are in [`CLAUDE.md`](CLAUDE.md).
 
 ## operations
 
+- [[feature-register]] -- every feature with status, defects, dependencies and acceptance criteria
 - [[reviewer-dossier]] -- full product, technical and production-readiness dossier for outside reviewers
 - [[review-package]] -- screenshot shot list, honest feature status, and agreed roadmap for outside reviewers
 

@@ -152,8 +152,8 @@ SceneKit (deprecated by Apple in favor of RealityKit, still functional). The 3D 
 |---|---|---|---|---|
 | 1 | Install on iPad | Unsigned IPA signed by Sideloadly with a free Apple ID | DEVICE-TESTED: WORKS | Owner ran the app. Profile trust and Developer Mode were required |
 | 2 | LiDAR room scan | RoomPlan capture, Finish, Save | DEVICE-TESTED: DEFECT | Produced models. An open-plan area past an opening (kitchen beyond dining room) was not captured. Walls on three of four sides in one scan |
-| 3 | Multi-room scanning | "Finish Room", "Scan Next Room", merge into one scan | UNTESTED | No device result. Merge uses RoomPlan JSON key names that are not documented |
-| 4 | Live 3D preview while scanning | Small rotating model during capture | UNTESTED | |
+| 3 | Multi-room scanning | "Finish Room", "Scan Next Room", merge into one scan | UNTESTED (buttons seen on device, 2 Dec) | The Finish Room, Scan Next Room and Save Scan buttons appeared after a capture. A merged two-room save has not been observed. Merge uses RoomPlan JSON key names that are not documented |
+| 4 | Live 3D preview while scanning | Small rotating model during capture | DEVICE-TESTED: appears (2 Dec) | A shape was visible during scanning. How it grows as walls are found has not been checked |
 | 5 | Furniture and fixtures switch | Hide or keep detected objects in saved scan | UNTESTED | |
 | 6 | Scan list and detail | Browse scans, summary, object counts | DEVICE-TESTED: WORKS | Seen in screenshots |
 | 7 | 3D model, Apple Quick Look | Apple's built-in viewer of the exported model | DEVICE-TESTED: WORKS | Plain white geometry; cannot show textures |
@@ -168,11 +168,11 @@ SceneKit (deprecated by Apple in favor of RealityKit, still functional). The 3D 
 | 16 | Exports | PDF, PNG, DXF (12 layers), IFC4, OBJ, PLY, XYZ, CSV, JSON, AR view | UNTESTED | An IFC prototype was validated offline in separate Python code. The app's own exports have not been opened in outside software |
 | 17 | AR tape measure | Camera plus LiDAR point-to-point measure | UNTESTED | |
 | 18 | Property summary | Group plans by property and floor | UNTESTED | |
-| 19 | LAN sync | Send plans as JSON to a desktop receiver | UNTESTED | See Section 10 |
+| 19 | LAN sync | Send plans as JSON to a desktop receiver | DISABLED | Switched off in code on 2 Dec (`LANSyncView.isEnabled = false`) until the transfer is encrypted and the token is kept in the Keychain. See Section 10 |
 | 20 | Renovation summary PDF | Wall removals, materials, item list | UNTESTED | |
 | 21 | Automated tests | Geometry, persistence, estimating, exports | NOT PRESENT | No test target |
 | 22 | Signed builds and TestFlight | Archive job in CI | BLOCKED | Job exists but signing is not configured |
-| 23 | Run from Xcode with debugging | Real logs and breakpoints on the iPad | BLOCKED | Owner is partway through signing in Xcode; no run result yet |
+| 23 | Run from Xcode with debugging | Real logs and breakpoints on the iPad | DEVICE-TESTED: works for the scan screen (2 Dec) | The app ran from Xcode 27 beta on an iPad Pro (M5, iOS 27.3). The Design & Renovate flow has not yet been run from Xcode |
 
 ## 6. Subsystem notes
 
@@ -220,7 +220,8 @@ DXF is version R12 (AC1009) with 12 layers. IFC is hand-written STEP text (IFC4)
 | 26 Nov 2026 | CI | Multi-room scanning, textures, shaped furniture, catalog, levels, cost estimate, wall types and symbols compiled. One compile error (a number type mismatch) found by CI and fixed |
 | 29 Nov 2026 | Owner screenshots | Floor plan generated from the 27 Nov scan: three wall sides, door arc, window symbols, room label "0 SF"; Apple 3D model plain white with floor extending past the missing wall |
 | 29 to 30 Nov 2026 | Owner report | Finishes and furniture "do not work". Triggered the floor fix (`e139011`) and tap feedback (`af2c058`) |
-| 2 Dec 2026 | Owner screenshots | Xcode 27 beta installed on a new Mac; iOS 27.3 platform support selected; project opened; "Update to recommended settings" prompt declined; signing step in progress; no run on device yet |
+| 2 Dec 2026 | Owner screenshots | Xcode 27 beta installed on a new Mac; iOS 27.3 platform support selected; project opened; "Update to recommended settings" prompt declined |
+| 2 Dec 2026 | Owner screenshots, Xcode run | First run from Xcode on an iPad Pro (M5, iOS 27.3): empty My Scans screen (fresh install, new bundle id); scan screen with live guidance ("Move device to start", "Move farther away") and live preview; after Finish Room, the Scan Next Room and Save Scan buttons and the multi-room message appear; about 1 GB app memory at 60 frames per second. Apple's Graphics HUD and a Game Mode warning were visible (debug only; warning key added in `bfc86a5`) |
 | Throughout | CI | More than 30 compile runs on the branch. Early failures were project-file paths, a masked failure fixed with `pipefail`, and a simulator SDK mismatch on the runner. The latest commit compiles |
 
 ## 8. Quality assurance state
@@ -246,7 +247,7 @@ DXF is version R12 (AC1009) with 12 layers. IFC is hand-written STEP text (IFC4)
 | R3 | High | Multi-room merge depends on undocumented serialization keys | Source | Store room captures separately with placement in the model |
 | R4 | High | No automated tests | Repository | Geometry, persistence, estimating, export regression tests |
 | R5 | High | Open-plan scans truncated by RoomPlan | Device screenshots | Per-room capture, manual wall completion, guidance in the scan screen |
-| R6 | Medium | LAN sync uses plain HTTP; its shared token is stored unencrypted in UserDefaults | Source | Secure with TLS and Keychain, or disable |
+| R6 | Medium | LAN sync used plain HTTP; its shared token was stored unencrypted in UserDefaults | Source | Disabled in code on 2 Dec. Re-enable only after TLS, Keychain storage and receiver authentication are verified |
 | R7 | Medium | SceneKit deprecated | Apple documentation | Add a rendering abstraction; defer migration |
 | R8 | Medium | Starter prices unverified | Source | Label as modeled; allow contractor-verified prices; compare with real quotes |
 | R9 | Medium | No schema versions, no migrations, saving only at actions, no recovery | Source | Add versioned schema, autosave, recovery |
@@ -262,7 +263,7 @@ DXF is version R12 (AC1009) with 12 layers. IFC is hand-written STEP text (IFC4)
 
 - **Data collected:** none sent to the developer. The app has no accounts, backend or analytics. Scans, plans, notes and photos stay on the device.
 - **Network calls:** a ZIP code is sent to `api.zippopotam.us`; requests for two public data files go to `fred.stlouisfed.org`. Both use HTTPS. Neither request carries scan data.
-- **LAN sync (optional):** sends all floor plans as JSON to an address the user types, over plain HTTP, with a shared token header. The token is saved in UserDefaults (not Keychain). On an untrusted network the plans and token could be read or altered. Recommendation: disable until TLS and Keychain storage are in place.
+- **LAN sync:** **disabled in code since 2 Dec 2026.** When enabled it sent all floor plans as JSON to an address the user types, over plain HTTP, with a shared token header saved in UserDefaults (not Keychain). On an untrusted network the plans and token could be read or altered. It stays off until TLS, Keychain storage and receiver authentication are in place and tested.
 - **Camera:** used only for scanning and AR measure. The app itself does not store camera images; RoomPlan and ARKit process them. What Apple's frameworks retain was not audited.
 - **Photos on annotations:** chosen by the user through the system picker and stored beside the plan.
 - **App Store readiness:** no privacy policy, no privacy manifest, no review of required-reason API use. Not assessed.
@@ -294,22 +295,23 @@ DXF is version R12 (AC1009) with 12 layers. IFC is hand-written STEP text (IFC4)
 
 **Verdict.** Not production-ready. A reasonable current label is "feature-rich prototype, runtime-unverified".
 
-## 13. Agreed roadmap
+## 13. Agreed roadmap (revised after the reviewer's response of 2 December)
 
-Reliability comes before features. No existing feature is removed.
+Reliability comes before features. No existing feature is removed and the product scope is kept. A feature counts as done only when it works on a device, persists, recovers, and propagates to every dependent output (see [[feature-register]]).
 
 | Phase | Work | Exit criteria |
 |---|---|---|
-| 0. Stabilize on device | Run from Xcode, read logs, fix failures | Scan, save, view, finish, place, estimate and export each demonstrated on an iPad with screenshots |
-| 1. Canonical property model | Single source of truth for scans, drafted geometry, renovation changes, components, furnishings, materials, measurements, costs. Original scan data kept apart from proposed changes. Each room capture stored on its own with its placement | One edit (for example removing a wall) appears in 3D, blueprint, editor, schedule, estimate and exports |
-| 2. Tests | Geometry, persistence, estimation and export regression tests; CI runs them | Tests fail when behavior regresses |
-| 3. Honest data labeling | Mark each value as measured, user-entered, assumed or estimated; separate modeled, government-adjusted and contractor-verified prices | Labels visible in the UI and exports |
-| 4. Safety net | Undo and redo everywhere, autosave, recovery, schema versions | Kill-and-relaunch loses nothing |
-| 5. Security | Secure or disable LAN sync | No plaintext token; no plain HTTP unless explicitly allowed |
-| 6. Rendering abstraction | Layer over SceneKit, no migration yet | Scene code no longer depends on SceneKit types outside the adapter |
-| 7. Release hygiene | Stable `main`, reproducible build, signing verified, README matches code | A signed build installs without Sideloadly |
-| 8. Visual identity | Keep the existing icon; extend its navy, cyan and white look across the app | Consistent design pass |
-| Later | Budget-driven redesign proposals | Not started |
+| 0. Runtime stabilization | Run from Xcode, read logs, fix the reported editing failures, confirm the `e139011` and `af2c058` fixes | Scan, save, view, finish, place, estimate and export each shown working on a device with screenshots |
+| 1. Protect the existing app | Disable insecure LAN transfer (done 2 Dec); keep sample scans and plans as fixtures; start automated regression tests | Fixtures committed; first tests run in CI |
+| 2. Canonical property architecture | Versioned model with persistent element ids, geometry, dimensions, level, provenance (measured, inferred, user-entered), materials, revision history; room captures stored separately with placement; scenarios resolve on top of untouched scan data; scan-quality review and manual boundary correction | One edit appears in 3D, blueprint, schedule, estimate and exports from the same revision |
+| 3. Unified renovation workflows | 2D, 3D, quantities, costs, documents and exports all derive from the resolved revision | A wall removal updates all of them |
+| 4. Reliability and validation | Undo and redo everywhere, autosave, recovery, exports opened in outside software, performance checks, three price classes, structural warnings carried through | Kill-and-relaunch loses nothing; every export validated |
+| 5. Architectural components | Parametric roofs, foundations, floor slabs, stairs, building-system layers | Pitch, span, overhang and level edit and change quantities |
+| 6. Product refinement | Navy, cyan and white identity extended; accessibility; onboarding; catalog quality | Design and accessibility pass |
+| 7. Release preparation | Signing, privacy policy, security review, README matching code, stable `main`, controlled beta | A signed build installs without Sideloadly |
+| 8. Advanced intelligence | Budget-driven redesign proposals | Not started; on the roadmap |
+
+Rendering: keep SceneKit through stabilization, add renderer-independent interfaces in phase 2, build a RealityKit renderer alongside later and retire SceneKit only after rendering parity passes the regression suite.
 
 ## 14. Questions for the reviewer
 
@@ -376,3 +378,18 @@ Also useful: Xcode error text or console output once the app runs from Xcode.
 ## Appendix F: Glossary
 
 **RoomPlan:** Apple framework that turns a LiDAR scan into walls, doors, windows and objects. **CapturedRoom:** its result type. **SceneKit:** Apple's older 3D framework. **RealityKit:** Apple's newer 3D framework. **DXF, IFC:** CAD and building-information interchange formats. **BEA RPP:** Bureau of Economic Analysis Regional Price Parities. **FRED:** Federal Reserve Bank of St. Louis economic data service. **Canonical property model:** the planned single data model every screen and export reads from.
+
+## Appendix G: Reviewer responses recorded (2 December 2026)
+
+The outside reviewer answered the seven questions. Their positions, as decisions for the project:
+
+1. **Canonical property model:** required, not optional. Each element has a persistent id, geometry, dimensions, level, provenance, materials and revision history. The original capture is never overwritten by a proposed renovation.
+2. **Open-plan capture:** per-room capture plus manual wall completion is enough for the first release; no photogrammetry yet. Add a scan-quality review stage. Distinguish verified geometry from inferred geometry; an incomplete scan must not look like a complete model.
+3. **Cost estimates:** ship with three classes: modeled estimate, regionally adjusted estimate, verified price (user-supplied with source and date). Do not present the -15 to +25 percent range as statistically validated. Show exclusions, assumptions, method and data date.
+4. **Disclaimers:** cannot be judged from a summary; the exact in-app wording must be reviewed. Disclaimers alone are not enough: a proposed wall removal should carry load-bearing status, concealed-utility status and permit status as "unknown or unverified" through the editor, estimates and exports.
+5. **Tests before TestFlight:** geometry, multi-room capture, renovation editing, state propagation, persistence and migration, cost math, exports, security, UI interactions, physical devices, accessibility. Tests accompany each change instead of waiting for the refactor.
+6. **SceneKit:** keep it, stabilize it, add renderer-independent interfaces, then a RealityKit renderer alongside, then retire SceneKit after parity.
+7. **Usability priority:** (1) LiDAR capture and scan review, (2) Design and Renovate, (3) the blueprint editor. Visual review waits for real screenshots.
+
+Reviewer's further requirement: do not commission another large feature expansion until a real room can be scanned, modified, saved, reopened, and turned into consistent documents.
+

@@ -3,6 +3,12 @@ import SwiftUI
 /// Pushes every saved floor plan, as JSON, to the small Python receiver in
 /// `tools/lexdar_receiver.py` running on a computer on the same network.
 struct LANSyncView: View {
+    /// Off on purpose. The transfer is plain HTTP and the shared token is kept
+    /// in UserDefaults, so plans and the token could be read or altered on an
+    /// untrusted network. Turn this on again only after the transfer uses TLS,
+    /// the token is stored in the Keychain, and the receiver is authenticated.
+    static let isEnabled = false
+
     @EnvironmentObject private var store: ScanStore
     @AppStorage("lanSyncURL") private var serverURL = ""
     @AppStorage("lanSyncToken") private var sharedToken = ""
@@ -39,6 +45,10 @@ struct LANSyncView: View {
 
     @MainActor
     private func send() async {
+        guard Self.isEnabled else {
+            status = "Sync is switched off until the transfer is secured."
+            return
+        }
         guard let base = URL(string: serverURL.trimmingCharacters(in: .whitespaces)),
               base.scheme == "http" || base.scheme == "https" else {
             status = "Enter a full address such as http://192.168.1.20:8765"
