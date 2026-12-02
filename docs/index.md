@@ -40,6 +40,7 @@ repository. The rules are in [`CLAUDE.md`](CLAUDE.md).
 
 ## operations
 
+- [[reviewer-dossier]] -- full product, technical and production-readiness dossier for outside reviewers
 - [[review-package]] -- screenshot shot list, honest feature status, and agreed roadmap for outside reviewers
 
 - [[ios-signing-and-sideloading]] -- CI build/sign pipeline + Windows-based sideloading
