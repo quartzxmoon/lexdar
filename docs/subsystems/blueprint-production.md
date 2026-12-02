@@ -310,6 +310,11 @@ box treads for the 3D and AR views.
   standard-library Python server that saves them under `received/`. The app
   remembers the address and shared token with `@AppStorage`.
 
+> ⚠️ **LAN sync is switched off** (`LANSyncView.isEnabled = false`, 2 Dec 2026) and its
+> menu item shows as disabled. Do not turn it on again until the transfer uses TLS, the
+> token is stored in the Keychain, and the receiver is authenticated, with a test showing an
+> unauthorized transfer is refused. The notes below describe how it worked when enabled.
+
 > ⚠️ Sync is plain HTTP, allowed only for local addresses by
 > `NSAllowsLocalNetworking` in `Lexdar/Info.plist`; a public address or HTTPS
 > endpoint is a different ATS question. iOS asks for Local Network permission
