@@ -1,0 +1,602 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3BAC02E85ECB447490953629 /* LexdarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 743A744A3EB243F5AB5F0E88 /* LexdarApp.swift */; };
+		F46A36D326F34567B4FEAAEA /* ScanProject.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC63A055A0004DB7AAEDE1F4 /* ScanProject.swift */; };
+		98F05D8AB660420796C72D9D /* CatalogItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = D44F75303EA642349E0E474C /* CatalogItem.swift */; };
+		30D2E4CF386E40A4B11896B6 /* Catalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = B99ABDA66872479181B74F66 /* Catalog.swift */; };
+		4D101CC405AF4E1588D3E2D5 /* CatalogExtra.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5D850D198E741CDA149DA99 /* CatalogExtra.swift */; };
+		575CB950EEF44BABAD2403A0 /* CostData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 142BA25E2E964073919F28FB /* CostData.swift */; };
+		2F9E2BF622874728BCEC2E2B /* CostModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2AF3A07EEFB4E779A6C6DD1 /* CostModel.swift */; };
+		7DBCE8F3049E4CA8B54C3A6A /* CostService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 258D3335505E4BD5ADCFEDEE /* CostService.swift */; };
+		F6DA408EA9634C8BB1C8FB98 /* RenovationPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F73E2EBACB8409FA4DD52D9 /* RenovationPlan.swift */; };
+		4C4838CADBFD448BAE96F6C7 /* ScanStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EA8FC9A06F643729CEBE3BE /* ScanStore.swift */; };
+		E540C96770E041ED9BCA8A2A /* FloorPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = F51EA2FD78804F33AD6878A9 /* FloorPlan.swift */; };
+		7667CE89DF3F41EEA2ADF01E /* RoomCaptureCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33981337934B4B4AA0E363FC /* RoomCaptureCoordinator.swift */; };
+		01CCF799A4AD45A99A7E5831 /* RoomCaptureRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC1E41BC060E465CAB421DA7 /* RoomCaptureRepresentable.swift */; };
+		903917E53C6541EC8CAD46FB /* ScanCaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D71BACDCE00B4F4BA3335AB6 /* ScanCaptureView.swift */; };
+		6598B1890B7F4834A7052A62 /* RoomSceneBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2D52DFAB5684A61A9062F1A /* RoomSceneBuilder.swift */; };
+		6E02BFC4CC994E2185DF903D /* MaterialTextures.swift in Sources */ = {isa = PBXBuildFile; fileRef = 525726F473F344ACBEF27CBF /* MaterialTextures.swift */; };
+		C901A0EAAB8443A78031A8C1 /* ItemModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9033B9687E254D2EA24A7A49 /* ItemModels.swift */; };
+		E02AB3AE9DBA4BA780484E1D /* Room3DViewer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10AA232B207F4F1D9E3097B7 /* Room3DViewer.swift */; };
+		CC4F98AE6947411C985CC0B1 /* RenovationSceneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40E7335093E14D6AABBF8E79 /* RenovationSceneView.swift */; };
+		9A9B120FFED04449955E0B1B /* RoomPlanImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEB041ED90424DCDB8A9EFE1 /* RoomPlanImporter.swift */; };
+		31B6CA6EF51E4BDE98CE10B4 /* FloorPlanSceneBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4554D78A16FF4C908D527F99 /* FloorPlanSceneBuilder.swift */; };
+		9D89A60125C34814BE19E0E3 /* LiveRoomPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 796F94F2978642F28F09AC7B /* LiveRoomPreview.swift */; };
+		89AEF956F2A44F63B47EBBE0 /* FloorPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D12459CDA6DE4EB1863BA0B1 /* FloorPlanView.swift */; };
+		F929A0D227104AFB9BF5CBC4 /* CatalogBrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2278A3A26F06447A98EE7C90 /* CatalogBrowserView.swift */; };
+		E3A6A026FB044B0DA34AE141 /* RenovationEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80686A9235A3481098720BFE /* RenovationEditorView.swift */; };
+		28C31DD6CB1546B5A637C0FD /* BlueprintLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69FB5F395CB84A84AD7E5D70 /* BlueprintLayout.swift */; };
+		8D9382C53FD54BFAA698DC98 /* BlueprintView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26BFF220DE3842A384BB21C3 /* BlueprintView.swift */; };
+		F9183B7CD0EA41AAB6C5DB79 /* BlueprintEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05B41ABCB3B4438E964A95D5 /* BlueprintEditorView.swift */; };
+		D5DA9C1069FD4987AC74FCAC /* BlueprintPDFExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5CBD3F9F6664AAAB5CEA937 /* BlueprintPDFExportView.swift */; };
+		122A2E2BA15A4B55BC2D727A /* FloorPlanListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4A7FB99628F41D4A1B015F0 /* FloorPlanListView.swift */; };
+		B31F87ECB800417887EA3925 /* FloorPlan3DPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95EF743B320747869BAFB675 /* FloorPlan3DPreviewView.swift */; };
+		EABBFB5421C14E868DB77A38 /* BlueprintDXFExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3F998A8DBB64C489A57FE1C /* BlueprintDXFExportView.swift */; };
+		80607AE9E26C4AF9BC697FB9 /* BlueprintAnnotationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0738011852B4CDC88F3AE59 /* BlueprintAnnotationView.swift */; };
+		B2DDBBA11F4C4D5DB2145C34 /* BlueprintPNGExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D39E2706D36544D7919119E1 /* BlueprintPNGExportView.swift */; };
+		072937E4A35C42C2922C9218 /* FloorPlanARView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2F2B203B84F4D3DA89A88D6 /* FloorPlanARView.swift */; };
+		DC00817465C84B659F9FB9E6 /* PropertySummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90C56B769F7F4FF48CD4FF1A /* PropertySummaryView.swift */; };
+		9C7EDE467F334784A072A01C /* FloorPlanMeshExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5551B7AE1E34C3AA8C4DA6E /* FloorPlanMeshExport.swift */; };
+		7CA70A709A104BC59D2AD29C /* FloorPlanIFCExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5386A53DF184C8BB1D073B3 /* FloorPlanIFCExport.swift */; };
+		FA253D19CAA34450854C1617 /* ModelExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915760F6E711408285A850CA /* ModelExportView.swift */; };
+		03536328D790480580C6F570 /* PlanScheduleExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 257E23BA08DD44349D85F259 /* PlanScheduleExport.swift */; };
+		C2BBE234E239486696C18DF8 /* LANSyncView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F93786651FD4E1EBEAAAC0B /* LANSyncView.swift */; };
+		15A1D63B959F45EA8EDC6FE2 /* MeasureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6458F460EB6B435AA6A474B5 /* MeasureView.swift */; };
+		930D8CA9554C49C6BEA7E7A7 /* RenovationSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA71052284C6490186D1E145 /* RenovationSummaryView.swift */; };
+		EC77E72618B6493A99D3AAEE /* CostEstimateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61C94296161D404AB57ED2B0 /* CostEstimateView.swift */; };
+		C5C886DBA93E41DC9D6F8341 /* PlanChecksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C4011D819664B79A0EEF39A /* PlanChecksView.swift */; };
+		C231D22E960B4A238CFC198C /* ScanListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3720FB306C1746649B088D68 /* ScanListView.swift */; };
+		27A25771C9CB41BD9231CA67 /* ScanDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5E561E323D4C6787526E4D /* ScanDetailView.swift */; };
+		E2DB4526BD21494B8955D0C3 /* USDZPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6202D9A0B752499384A86F3E /* USDZPreviewView.swift */; };
+		888D601B3F1941C2BEE7264A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F2D2C76CF7AD45509A9853C4 /* Assets.xcassets */; };
+		C0BE8281EDE24821857E7264 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7CE19D5D154A4DBA99C46366 /* Preview Assets.xcassets */; };
+		BF208D08589A4D4BBA09FE77 /* RoomPlan.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A6167F4CC6D240AE8FA867ED /* RoomPlan.framework */; };
+		CD28FFA34403456F96333ED3 /* ARKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2505045554654CA8A80E0E21 /* ARKit.framework */; };
+		AF5D8D0E094A49B0907DC787 /* SceneKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1DBA0D0A743E4E00AC8E48A7 /* SceneKit.framework */; };
+		2B395AF953D046D9955BE135 /* QuickLook.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CC9E883FFA88452C85A73220 /* QuickLook.framework */; };
+		D1A0E316A0054C5FBFA6A4D0 /* PDFKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B7B3FCDAB0544AF58D5129C7 /* PDFKit.framework */; };
+		28F0553BD20A47FF9C2A6BA5 /* PencilKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B7494CDDFFC748D2A51D8253 /* PencilKit.framework */; };
+		4B80EBFE6656439CAF420E3B /* PhotosUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0AD24065D76649A799D41BB4 /* PhotosUI.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		3A2CFBD70B994B15809A5101 /* Lexdar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Lexdar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		743A744A3EB243F5AB5F0E88 /* LexdarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LexdarApp.swift"; sourceTree = "<group>"; };
+		AC63A055A0004DB7AAEDE1F4 /* ScanProject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScanProject.swift"; sourceTree = "<group>"; };
+		D44F75303EA642349E0E474C /* CatalogItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CatalogItem.swift"; sourceTree = "<group>"; };
+		B99ABDA66872479181B74F66 /* Catalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Catalog.swift"; sourceTree = "<group>"; };
+		A5D850D198E741CDA149DA99 /* CatalogExtra.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CatalogExtra.swift"; sourceTree = "<group>"; };
+		142BA25E2E964073919F28FB /* CostData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CostData.swift"; sourceTree = "<group>"; };
+		C2AF3A07EEFB4E779A6C6DD1 /* CostModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CostModel.swift"; sourceTree = "<group>"; };
+		258D3335505E4BD5ADCFEDEE /* CostService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CostService.swift"; sourceTree = "<group>"; };
+		5F73E2EBACB8409FA4DD52D9 /* RenovationPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RenovationPlan.swift"; sourceTree = "<group>"; };
+		2EA8FC9A06F643729CEBE3BE /* ScanStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScanStore.swift"; sourceTree = "<group>"; };
+		F51EA2FD78804F33AD6878A9 /* FloorPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlan.swift"; sourceTree = "<group>"; };
+		33981337934B4B4AA0E363FC /* RoomCaptureCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RoomCaptureCoordinator.swift"; sourceTree = "<group>"; };
+		AC1E41BC060E465CAB421DA7 /* RoomCaptureRepresentable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RoomCaptureRepresentable.swift"; sourceTree = "<group>"; };
+		D71BACDCE00B4F4BA3335AB6 /* ScanCaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScanCaptureView.swift"; sourceTree = "<group>"; };
+		A2D52DFAB5684A61A9062F1A /* RoomSceneBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RoomSceneBuilder.swift"; sourceTree = "<group>"; };
+		525726F473F344ACBEF27CBF /* MaterialTextures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MaterialTextures.swift"; sourceTree = "<group>"; };
+		9033B9687E254D2EA24A7A49 /* ItemModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ItemModels.swift"; sourceTree = "<group>"; };
+		10AA232B207F4F1D9E3097B7 /* Room3DViewer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Room3DViewer.swift"; sourceTree = "<group>"; };
+		40E7335093E14D6AABBF8E79 /* RenovationSceneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RenovationSceneView.swift"; sourceTree = "<group>"; };
+		CEB041ED90424DCDB8A9EFE1 /* RoomPlanImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RoomPlanImporter.swift"; sourceTree = "<group>"; };
+		4554D78A16FF4C908D527F99 /* FloorPlanSceneBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlanSceneBuilder.swift"; sourceTree = "<group>"; };
+		796F94F2978642F28F09AC7B /* LiveRoomPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LiveRoomPreview.swift"; sourceTree = "<group>"; };
+		D12459CDA6DE4EB1863BA0B1 /* FloorPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlanView.swift"; sourceTree = "<group>"; };
+		2278A3A26F06447A98EE7C90 /* CatalogBrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CatalogBrowserView.swift"; sourceTree = "<group>"; };
+		80686A9235A3481098720BFE /* RenovationEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RenovationEditorView.swift"; sourceTree = "<group>"; };
+		69FB5F395CB84A84AD7E5D70 /* BlueprintLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintLayout.swift"; sourceTree = "<group>"; };
+		26BFF220DE3842A384BB21C3 /* BlueprintView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintView.swift"; sourceTree = "<group>"; };
+		05B41ABCB3B4438E964A95D5 /* BlueprintEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintEditorView.swift"; sourceTree = "<group>"; };
+		B5CBD3F9F6664AAAB5CEA937 /* BlueprintPDFExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintPDFExportView.swift"; sourceTree = "<group>"; };
+		F4A7FB99628F41D4A1B015F0 /* FloorPlanListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlanListView.swift"; sourceTree = "<group>"; };
+		95EF743B320747869BAFB675 /* FloorPlan3DPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlan3DPreviewView.swift"; sourceTree = "<group>"; };
+		B3F998A8DBB64C489A57FE1C /* BlueprintDXFExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintDXFExportView.swift"; sourceTree = "<group>"; };
+		F0738011852B4CDC88F3AE59 /* BlueprintAnnotationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintAnnotationView.swift"; sourceTree = "<group>"; };
+		D39E2706D36544D7919119E1 /* BlueprintPNGExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlueprintPNGExportView.swift"; sourceTree = "<group>"; };
+		B2F2B203B84F4D3DA89A88D6 /* FloorPlanARView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlanARView.swift"; sourceTree = "<group>"; };
+		90C56B769F7F4FF48CD4FF1A /* PropertySummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PropertySummaryView.swift"; sourceTree = "<group>"; };
+		D5551B7AE1E34C3AA8C4DA6E /* FloorPlanMeshExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlanMeshExport.swift"; sourceTree = "<group>"; };
+		D5386A53DF184C8BB1D073B3 /* FloorPlanIFCExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FloorPlanIFCExport.swift"; sourceTree = "<group>"; };
+		915760F6E711408285A850CA /* ModelExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ModelExportView.swift"; sourceTree = "<group>"; };
+		257E23BA08DD44349D85F259 /* PlanScheduleExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlanScheduleExport.swift"; sourceTree = "<group>"; };
+		0F93786651FD4E1EBEAAAC0B /* LANSyncView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LANSyncView.swift"; sourceTree = "<group>"; };
+		6458F460EB6B435AA6A474B5 /* MeasureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MeasureView.swift"; sourceTree = "<group>"; };
+		AA71052284C6490186D1E145 /* RenovationSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RenovationSummaryView.swift"; sourceTree = "<group>"; };
+		61C94296161D404AB57ED2B0 /* CostEstimateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CostEstimateView.swift"; sourceTree = "<group>"; };
+		9C4011D819664B79A0EEF39A /* PlanChecksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlanChecksView.swift"; sourceTree = "<group>"; };
+		3720FB306C1746649B088D68 /* ScanListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScanListView.swift"; sourceTree = "<group>"; };
+		8E5E561E323D4C6787526E4D /* ScanDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScanDetailView.swift"; sourceTree = "<group>"; };
+		6202D9A0B752499384A86F3E /* USDZPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "USDZPreviewView.swift"; sourceTree = "<group>"; };
+		F2D2C76CF7AD45509A9853C4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		7CE19D5D154A4DBA99C46366 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		A8AC28BA15C4499DBF451D32 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		A6167F4CC6D240AE8FA867ED /* RoomPlan.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = RoomPlan.framework; path = System/Library/Frameworks/RoomPlan.framework; sourceTree = SDKROOT; };
+		2505045554654CA8A80E0E21 /* ARKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ARKit.framework; path = System/Library/Frameworks/ARKit.framework; sourceTree = SDKROOT; };
+		1DBA0D0A743E4E00AC8E48A7 /* SceneKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SceneKit.framework; path = System/Library/Frameworks/SceneKit.framework; sourceTree = SDKROOT; };
+		CC9E883FFA88452C85A73220 /* QuickLook.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuickLook.framework; path = System/Library/Frameworks/QuickLook.framework; sourceTree = SDKROOT; };
+		B7B3FCDAB0544AF58D5129C7 /* PDFKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PDFKit.framework; path = System/Library/Frameworks/PDFKit.framework; sourceTree = SDKROOT; };
+		B7494CDDFFC748D2A51D8253 /* PencilKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PencilKit.framework; path = System/Library/Frameworks/PencilKit.framework; sourceTree = SDKROOT; };
+		0AD24065D76649A799D41BB4 /* PhotosUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PhotosUI.framework; path = System/Library/Frameworks/PhotosUI.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7B12F25A9FB84163B4A3E419 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF208D08589A4D4BBA09FE77 /* RoomPlan.framework in Frameworks */,
+				CD28FFA34403456F96333ED3 /* ARKit.framework in Frameworks */,
+				AF5D8D0E094A49B0907DC787 /* SceneKit.framework in Frameworks */,
+				2B395AF953D046D9955BE135 /* QuickLook.framework in Frameworks */,
+				D1A0E316A0054C5FBFA6A4D0 /* PDFKit.framework in Frameworks */,
+				28F0553BD20A47FF9C2A6BA5 /* PencilKit.framework in Frameworks */,
+				4B80EBFE6656439CAF420E3B /* PhotosUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D40B06E521BD40E58B4E2597 = {
+			isa = PBXGroup;
+			children = (
+				5E21D2E317D54BB9A1DB5F5A /* Lexdar */,
+				8C3688A4FF4A4A2496799CDD /* Frameworks */,
+				B9272993E5174FDC8F9D910B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B9272993E5174FDC8F9D910B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3A2CFBD70B994B15809A5101 /* Lexdar.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8C3688A4FF4A4A2496799CDD /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A6167F4CC6D240AE8FA867ED /* RoomPlan.framework */,
+				2505045554654CA8A80E0E21 /* ARKit.framework */,
+				1DBA0D0A743E4E00AC8E48A7 /* SceneKit.framework */,
+				CC9E883FFA88452C85A73220 /* QuickLook.framework */,
+				B7B3FCDAB0544AF58D5129C7 /* PDFKit.framework */,
+				B7494CDDFFC748D2A51D8253 /* PencilKit.framework */,
+				0AD24065D76649A799D41BB4 /* PhotosUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		5E21D2E317D54BB9A1DB5F5A /* Lexdar */ = {
+			isa = PBXGroup;
+			children = (
+				743A744A3EB243F5AB5F0E88 /* LexdarApp.swift */,
+				AE5C0823A55B4B6992F000A6 /* Models */,
+				A390764ED45042F985BE47BF /* Scanning */,
+				FD931A83A8374FEAA76F6385 /* Views */,
+				0133FC8D757940A68B6B8DC0 /* Preview Content */,
+				A8AC28BA15C4499DBF451D32 /* Info.plist */,
+				F2D2C76CF7AD45509A9853C4 /* Assets.xcassets */,
+			);
+			path = Lexdar;
+			sourceTree = "<group>";
+		};
+		AE5C0823A55B4B6992F000A6 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AC63A055A0004DB7AAEDE1F4 /* ScanProject.swift */,
+				D44F75303EA642349E0E474C /* CatalogItem.swift */,
+				B99ABDA66872479181B74F66 /* Catalog.swift */,
+				A5D850D198E741CDA149DA99 /* CatalogExtra.swift */,
+				142BA25E2E964073919F28FB /* CostData.swift */,
+				C2AF3A07EEFB4E779A6C6DD1 /* CostModel.swift */,
+				258D3335505E4BD5ADCFEDEE /* CostService.swift */,
+				5F73E2EBACB8409FA4DD52D9 /* RenovationPlan.swift */,
+				2EA8FC9A06F643729CEBE3BE /* ScanStore.swift */,
+				F51EA2FD78804F33AD6878A9 /* FloorPlan.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A390764ED45042F985BE47BF /* Scanning */ = {
+			isa = PBXGroup;
+			children = (
+				33981337934B4B4AA0E363FC /* RoomCaptureCoordinator.swift */,
+				AC1E41BC060E465CAB421DA7 /* RoomCaptureRepresentable.swift */,
+				D71BACDCE00B4F4BA3335AB6 /* ScanCaptureView.swift */,
+				A2D52DFAB5684A61A9062F1A /* RoomSceneBuilder.swift */,
+				525726F473F344ACBEF27CBF /* MaterialTextures.swift */,
+				9033B9687E254D2EA24A7A49 /* ItemModels.swift */,
+				10AA232B207F4F1D9E3097B7 /* Room3DViewer.swift */,
+				40E7335093E14D6AABBF8E79 /* RenovationSceneView.swift */,
+				CEB041ED90424DCDB8A9EFE1 /* RoomPlanImporter.swift */,
+				4554D78A16FF4C908D527F99 /* FloorPlanSceneBuilder.swift */,
+				796F94F2978642F28F09AC7B /* LiveRoomPreview.swift */,
+			);
+			path = Scanning;
+			sourceTree = "<group>";
+		};
+		FD931A83A8374FEAA76F6385 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D12459CDA6DE4EB1863BA0B1 /* FloorPlanView.swift */,
+				2278A3A26F06447A98EE7C90 /* CatalogBrowserView.swift */,
+				80686A9235A3481098720BFE /* RenovationEditorView.swift */,
+				69FB5F395CB84A84AD7E5D70 /* BlueprintLayout.swift */,
+				26BFF220DE3842A384BB21C3 /* BlueprintView.swift */,
+				05B41ABCB3B4438E964A95D5 /* BlueprintEditorView.swift */,
+				B5CBD3F9F6664AAAB5CEA937 /* BlueprintPDFExportView.swift */,
+				F4A7FB99628F41D4A1B015F0 /* FloorPlanListView.swift */,
+				95EF743B320747869BAFB675 /* FloorPlan3DPreviewView.swift */,
+				B3F998A8DBB64C489A57FE1C /* BlueprintDXFExportView.swift */,
+				F0738011852B4CDC88F3AE59 /* BlueprintAnnotationView.swift */,
+				D39E2706D36544D7919119E1 /* BlueprintPNGExportView.swift */,
+				B2F2B203B84F4D3DA89A88D6 /* FloorPlanARView.swift */,
+				90C56B769F7F4FF48CD4FF1A /* PropertySummaryView.swift */,
+				D5551B7AE1E34C3AA8C4DA6E /* FloorPlanMeshExport.swift */,
+				D5386A53DF184C8BB1D073B3 /* FloorPlanIFCExport.swift */,
+				915760F6E711408285A850CA /* ModelExportView.swift */,
+				257E23BA08DD44349D85F259 /* PlanScheduleExport.swift */,
+				0F93786651FD4E1EBEAAAC0B /* LANSyncView.swift */,
+				6458F460EB6B435AA6A474B5 /* MeasureView.swift */,
+				AA71052284C6490186D1E145 /* RenovationSummaryView.swift */,
+				61C94296161D404AB57ED2B0 /* CostEstimateView.swift */,
+				9C4011D819664B79A0EEF39A /* PlanChecksView.swift */,
+				3720FB306C1746649B088D68 /* ScanListView.swift */,
+				8E5E561E323D4C6787526E4D /* ScanDetailView.swift */,
+				6202D9A0B752499384A86F3E /* USDZPreviewView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		0133FC8D757940A68B6B8DC0 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				7CE19D5D154A4DBA99C46366 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D7633E21A24B4EA5BF19AD68 /* Lexdar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4ED099DBC2634E229AB47CF4 /* Build configuration list for PBXNativeTarget "Lexdar" */;
+			buildPhases = (
+				871949C5C4414A9B89270537 /* Sources */,
+				7B12F25A9FB84163B4A3E419 /* Frameworks */,
+				7EBEE7790A7A4C3C87EB8481 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Lexdar;
+			productName = Lexdar;
+			productReference = 3A2CFBD70B994B15809A5101 /* Lexdar.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		825461BD115C4FF9A17D7F5A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					D7633E21A24B4EA5BF19AD68 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 52019F64537E4A00BFF89525 /* Build configuration list for PBXProject "Lexdar" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D40B06E521BD40E58B4E2597;
+			productRefGroup = B9272993E5174FDC8F9D910B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D7633E21A24B4EA5BF19AD68 /* Lexdar */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7EBEE7790A7A4C3C87EB8481 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				888D601B3F1941C2BEE7264A /* Assets.xcassets in Resources */,
+				C0BE8281EDE24821857E7264 /* Preview Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		871949C5C4414A9B89270537 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BAC02E85ECB447490953629 /* LexdarApp.swift in Sources */,
+				F46A36D326F34567B4FEAAEA /* ScanProject.swift in Sources */,
+				98F05D8AB660420796C72D9D /* CatalogItem.swift in Sources */,
+				30D2E4CF386E40A4B11896B6 /* Catalog.swift in Sources */,
+				4D101CC405AF4E1588D3E2D5 /* CatalogExtra.swift in Sources */,
+				575CB950EEF44BABAD2403A0 /* CostData.swift in Sources */,
+				2F9E2BF622874728BCEC2E2B /* CostModel.swift in Sources */,
+				7DBCE8F3049E4CA8B54C3A6A /* CostService.swift in Sources */,
+				F6DA408EA9634C8BB1C8FB98 /* RenovationPlan.swift in Sources */,
+				4C4838CADBFD448BAE96F6C7 /* ScanStore.swift in Sources */,
+				E540C96770E041ED9BCA8A2A /* FloorPlan.swift in Sources */,
+				7667CE89DF3F41EEA2ADF01E /* RoomCaptureCoordinator.swift in Sources */,
+				01CCF799A4AD45A99A7E5831 /* RoomCaptureRepresentable.swift in Sources */,
+				903917E53C6541EC8CAD46FB /* ScanCaptureView.swift in Sources */,
+				6598B1890B7F4834A7052A62 /* RoomSceneBuilder.swift in Sources */,
+				6E02BFC4CC994E2185DF903D /* MaterialTextures.swift in Sources */,
+				C901A0EAAB8443A78031A8C1 /* ItemModels.swift in Sources */,
+				E02AB3AE9DBA4BA780484E1D /* Room3DViewer.swift in Sources */,
+				CC4F98AE6947411C985CC0B1 /* RenovationSceneView.swift in Sources */,
+				9A9B120FFED04449955E0B1B /* RoomPlanImporter.swift in Sources */,
+				31B6CA6EF51E4BDE98CE10B4 /* FloorPlanSceneBuilder.swift in Sources */,
+				9D89A60125C34814BE19E0E3 /* LiveRoomPreview.swift in Sources */,
+				89AEF956F2A44F63B47EBBE0 /* FloorPlanView.swift in Sources */,
+				F929A0D227104AFB9BF5CBC4 /* CatalogBrowserView.swift in Sources */,
+				E3A6A026FB044B0DA34AE141 /* RenovationEditorView.swift in Sources */,
+				28C31DD6CB1546B5A637C0FD /* BlueprintLayout.swift in Sources */,
+				8D9382C53FD54BFAA698DC98 /* BlueprintView.swift in Sources */,
+				F9183B7CD0EA41AAB6C5DB79 /* BlueprintEditorView.swift in Sources */,
+				D5DA9C1069FD4987AC74FCAC /* BlueprintPDFExportView.swift in Sources */,
+				122A2E2BA15A4B55BC2D727A /* FloorPlanListView.swift in Sources */,
+				B31F87ECB800417887EA3925 /* FloorPlan3DPreviewView.swift in Sources */,
+				EABBFB5421C14E868DB77A38 /* BlueprintDXFExportView.swift in Sources */,
+				80607AE9E26C4AF9BC697FB9 /* BlueprintAnnotationView.swift in Sources */,
+				B2DDBBA11F4C4D5DB2145C34 /* BlueprintPNGExportView.swift in Sources */,
+				072937E4A35C42C2922C9218 /* FloorPlanARView.swift in Sources */,
+				DC00817465C84B659F9FB9E6 /* PropertySummaryView.swift in Sources */,
+				9C7EDE467F334784A072A01C /* FloorPlanMeshExport.swift in Sources */,
+				7CA70A709A104BC59D2AD29C /* FloorPlanIFCExport.swift in Sources */,
+				FA253D19CAA34450854C1617 /* ModelExportView.swift in Sources */,
+				03536328D790480580C6F570 /* PlanScheduleExport.swift in Sources */,
+				C2BBE234E239486696C18DF8 /* LANSyncView.swift in Sources */,
+				15A1D63B959F45EA8EDC6FE2 /* MeasureView.swift in Sources */,
+				930D8CA9554C49C6BEA7E7A7 /* RenovationSummaryView.swift in Sources */,
+				EC77E72618B6493A99D3AAEE /* CostEstimateView.swift in Sources */,
+				C5C886DBA93E41DC9D6F8341 /* PlanChecksView.swift in Sources */,
+				C231D22E960B4A238CFC198C /* ScanListView.swift in Sources */,
+				27A25771C9CB41BD9231CA67 /* ScanDetailView.swift in Sources */,
+				E2DB4526BD21494B8955D0C3 /* USDZPreviewView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		8ABE13B648A14139AEEE3BF6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FE026EC32B694013B175C94B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C12F051A9340432C99AC9D50 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Lexdar/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Lexdar/Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lexdar.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+
+			};
+			name = Debug;
+		};
+		0A4461E3B32F4191936277A8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Lexdar/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Lexdar/Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lexdar.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		52019F64537E4A00BFF89525 /* Build configuration list for PBXProject "Lexdar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8ABE13B648A14139AEEE3BF6 /* Debug */,
+				FE026EC32B694013B175C94B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4ED099DBC2634E229AB47CF4 /* Build configuration list for PBXNativeTarget "Lexdar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C12F051A9340432C99AC9D50 /* Debug */,
+				0A4461E3B32F4191936277A8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 825461BD115C4FF9A17D7F5A /* Project object */;
+}
