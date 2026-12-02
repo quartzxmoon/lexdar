@@ -40,6 +40,8 @@ repository. The rules are in [`CLAUDE.md`](CLAUDE.md).
 
 ## operations
 
+- [[review-package]] -- screenshot shot list, honest feature status, and agreed roadmap for outside reviewers
+
 - [[ios-signing-and-sideloading]] -- CI build/sign pipeline + Windows-based sideloading
   (no Mac needed to build or install)
 
